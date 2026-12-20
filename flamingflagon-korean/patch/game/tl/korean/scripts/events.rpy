@@ -32,6 +32,10 @@ translate korean odachi_bond_03_a20cefa7:
 
     "…"
 
+translate korean about_odachi_bodyguard_work_9d7ee0fb:
+
+    Odachi shock "아!"
+
 translate korean murry_bond_01_234d7fa8:
 
     Fen "-킁킁-"
@@ -1024,9 +1028,89 @@ translate korean marcus_convo_01_e3908c2a:
 
     Marcus normal "다시 불꽃 술잔에 오니 좋다."
 
+translate korean marcus_convo_01_5de15c53:
+
+    Marcus smile "음식이 그 어느 때보다 맛있어. 길 저 아래까지 냄새가 나더라고."
+
 translate korean marcus_convo_01_ee05b4d1:
 
     Fen "몇 개는 아주 잘 나왔어!"
+
+translate korean marcus_convo_01_ff77e33b:
+
+    Marcus grin "오, 믿고말고. 여기 누군가 확실히 입맛을 대접할 줄 아는구먼."
+
+translate korean marcus_convo_01_b5aa9b2d:
+
+    Fen "이제 제 자랑 요리라고 할 수 있어요."
+
+translate korean marcus_convo_01_a44af3f8:
+
+    Marcus smile "그럼 곱빼기로 줘야겠네. 네 자랑을 허투루 버릴 순 없지."
+
+translate korean marcus_convo_02_6c3d21f6:
+
+    Marcus stern "가끔 애들이 어떻게 지내나 궁금해."
+
+translate korean marcus_convo_02_06d001e1:
+
+    Marcus "몇 년째 안 왔어. 편지만 오고, 그것도 점점 줄어."
+
+translate korean marcus_convo_02_aebe36db:
+
+    Fen "그렇다고 신경 안 쓰는 건 아니에요."
+
+translate korean marcus_convo_02_888367bc:
+
+    Marcus smile "아마 그렇겠지. 자기를 부르는 걸 좇으라고 키웠으니까..."
+
+translate korean marcus_convo_02_415d67d6:
+
+    Marcus stresse "그냥 이렇게 조용할 줄은 몰랐어..."
+
+translate korean marcus_convo_02_7aa430b7:
+
+    Fen "다시 연락해 보고 싶어지시면, 아마 좋아할 거예요."
+
+translate korean marcus_convo_02_fa1ec682:
+
+    Marcus smile "그래 볼까."
+
+translate korean marcus_convo_02_a7528458:
+
+    Fen "여기 두고 간 게 뭔지 그 애들이 알았으면 좋겠어요."
+
+translate korean marcus_convo_02_9caa9ab0:
+
+    Marcus stern "다들 선택을 하는 거지. 그 애들 선택이 행복한 곳으로 이끌어 주길 바랄 뿐이야."
+
+translate korean fen_dream_star1_0264c1ec:
+
+    "다시 주방이다. 나이 든 개과 남자와 함께."
+
+translate korean fen_dream_star1_c870dd8c:
+
+    "???" "자, 이제 양파를 천천히 저어 주기만 하면 돼. 이렇게."
+
+translate korean fen_dream_star1_d34fcbc3:
+
+    "작은 의자 위에 올라서서, 조그만 손에 뒤집개를 꼭 쥐고 있다."
+
+translate korean fen_dream_star1_69990d6c:
+
+    "나이 든 개가 뒤에 서서, 커다란 손으로 당신 손을 부드럽게 이끌어 지글거리는 팬 위로 뒤집개를 움직인다."
+
+translate korean fen_dream_star1_1bcc6225:
+
+    Fen "얼마나 저어요?"
+
+translate korean fen_dream_star1_dc078867:
+
+    "???" "갈색이 될 때까지. 걱정 마, 눈보다 코가 먼저 알려 줄 거야."
+
+translate korean fen_dream_star1_897e41d6:
+
+    "살짝 뒤로 기대 그의 가슴에 닿자, 포근한 담요처럼 감싸 오는 그의 온기가 느껴진다..."
 
 translate korean fen_dream_star1_a20cefa7:
 
@@ -1035,6 +1119,86 @@ translate korean fen_dream_star1_a20cefa7:
 translate korean fen_dream_star2_a20cefa7:
 
     "…"
+
+translate korean fen_dream_star2_12e0bfa3:
+
+    "???" "음, 이 토마토소스 끝내준다. 새콤달콤 짭짤한 게 딱 맞아!"
+
+translate korean fen_dream_star2_408490a1:
+
+    "나이 든 개는 스파게티 한 접시를 거의 마시듯 들이켰다."
+
+translate korean fen_dream_star2_181101bd:
+
+    "???" "한 접시 더!"
+
+translate korean fen_dream_star2_66d502d9:
+
+    Fen "진짜요? 뚱뚱한 늙은 똥개 되려고 작정한 거 아니죠?"
+
+translate korean fen_dream_star2_44c7ea58:
+
+    "???" "하! 그럴 일은 절대 없지!"
+
+translate korean fen_dream_star2_5b640a88:
+
+    "???" "매일 그렇게 돌을 날라 대니, 연료를 줄일 게 아니라 더 넣어야 해."
+
+translate korean fen_dream_star2_17aeb5c7:
+
+    Fen "네, 네. 여기요, 수고한 상이에요."
+
+translate korean fen_dream_star2_f9a1ba5e:
+
+    "그의 접시에 스파게티를 듬뿍 담고, 소스를 큰 숟갈로 세 번 끼얹어 준다."
+
+translate korean fen_dream_star2_8c8d9ba5:
+
+    Fen "부양 유물은 아직 새로 안 나왔어요? 벌써 몇 달째잖아요."
+
+translate korean fen_dream_star2_7d17fc6c:
+
+    "???" "그래. 북부 구역에서 더 깊이 판다는 얘기가 있던데, 아직 한참 걸릴 거야."
+
+translate korean fen_dream_star2_ec8d6eb2:
+
+    "???" "그 말은 내 일이 더 많아진다는 거지. 불평할 게 없어!"
+
+translate korean fen_dream_star2_25c9bfe8:
+
+    "그는 두 번째 접시도 게 눈 감추듯 해치우고, 살짝 볼록해진 배를 토닥인다."
+
+translate korean fen_dream_star2_e90be7ba:
+
+    "???" "진짜 잘 먹었다. 이제 공식적으로 아빠보다 요리 잘하네. 더 가르칠 게 없다."
+
+translate korean fen_dream_star2_2b0062e7:
+
+    Fen "요리를 몽땅 저한테 떠넘기니까 그렇죠."
+
+translate korean fen_dream_star2_e8681919:
+
+    "???" "후회 없다! 하!"
+
+translate korean fen_dream_star2_cf4f21d9:
+
+    Fen "그렇다면 뭐..."
+
+translate korean fen_dream_star2_2539b8aa:
+
+    "만족스럽게 끙 하더니 그가 일어나, 아무렇지 않게 허리띠를 풀고 나머지 옷도 훌훌 벗는다."
+
+translate korean fen_dream_star2_e6918b9b:
+
+    "순식간에 홀딱 벗고는 전혀 개의치 않은 채, 벌써 헤엄이라도 치러 갈 것처럼 팔을 쭉쭉 편다."
+
+translate korean fen_dream_star2_6ae027ca:
+
+    "???" "자, 얼른 다 먹어라. 이제 목욕물이 딱 따뜻하게 데워졌을 거야."
+
+translate korean fen_dream_star2_941e1748:
+
+    Fen "말했잖아요, 이제 아빠랑 같이 안 씻는다고. 저 어린애 아니에요..."
 
 translate korean fen_dream_star2_a20cefa7_1:
 
@@ -1292,6 +1456,10 @@ translate korean kamau_intro_ec67b419_1:
 
     "???" "…"
 
+translate korean kamau_intro_8357fb70:
+
+    Fen "아!"
+
 translate korean kamau_intro_60164b05:
 
     Gunther "응?"
@@ -1372,6 +1540,10 @@ translate korean uriah_intro_4416e62f:
 
     Fen stern "음?"
 
+translate korean uriah_intro_dd22fdcc:
+
+    Fen shock "아!"
+
 translate korean uriah_intro_e3be89ff:
 
     Uriah "음?"
@@ -1391,6 +1563,10 @@ translate korean kamau_convo_03_c956ded4:
 translate korean kamau_convo_03_866c2901:
 
     "이런저런 얘기를 나누고, 그는 온 신경을 기울여 듣는다."
+
+translate korean marcus_convo_01_bae0fb03:
+
+    Fen "몇 개는 아주 잘 나왔어!"
 
 translate korean kamau_bond_02_a1278030:
 
@@ -1472,9 +1648,93 @@ translate korean odachi_convo_04_e804eb07:
 
     "그가 이를 드러내며 활짝 웃는다. 분명 감동하고 기뻐하는 눈치다."
 
+translate korean grimwald_convo_01_25df7c92:
+
+    Grimwald stern "그런 날이야."
+
+translate korean grimwald_convo_01_82f89f2a:
+
+    Grimwald "경범죄 몇 건. 경비병 징계 처분."
+
 translate korean grimwald_convo_01_f865cb0d:
 
     Grimwald angry "실제로 근무 중일 때는 꼬리 서비스 하지 말라고 일러 뒀어요."
+
+translate korean grimwald_convo_01_61744ed4:
+
+    Grimwald "근무 전이나 후, 휴식 시간엔 허락하기까지 하지. 실제 근무 시간만 아니면."
+
+translate korean grimwald_convo_01_07a3de60:
+
+    Fen "저 아니에요."
+
+translate korean grimwald_convo_01_5c7e6128:
+
+    "그림월드가 잠시 당신을 쳐다보다가 웃음을 터뜨린다."
+
+translate korean grimwald_convo_01_a912b490:
+
+    Grimwald "아니, 자네가 아니야. 사실 토끼 한 쌍이었지."
+
+translate korean grimwald_convo_01_6a10f3ef:
+
+    Grimwald "하지만 그들 잘못도 아니야. 경비병 규칙을 모르니까."
+
+translate korean grimwald_convo_01_6c18eee8:
+
+    Grimwald smile "말할 것도 없이, 오토는 다음 한 주 동안 즐겁게 변소 청소를 하게 될 거야."
+
+translate korean grimwald_convo_02_9d633b26:
+
+    Grimwald normal "최근 마을에 새 모험가들이 부쩍 많이 들어왔어."
+
+translate korean grimwald_convo_02_bfa25734:
+
+    Grimwald "관련 서류 작업이 정말 고역이었지. 이제 거의 끝나서 다행이야."
+
+translate korean grimwald_convo_02_0441febf:
+
+    Grimwald smile "안 그랬으면 여기 앉아서 자네랑 이야기할 시간도 없었을 거야."
+
+translate korean grimwald_convo_02_85a63e59:
+
+    Fen "서류 작업이요?"
+
+translate korean grimwald_convo_02_e4e8958c:
+
+    Grimwald normal "그래. 그들의 신원을 확인하고 기록해서, 알려진 범죄자가 섞여 있지 않은지 확인해야 하거든."
+
+translate korean grimwald_convo_02_2c40fdf0:
+
+    Grimwald "물론 모험가 길드도 자기네 쪽 일을 하지만, 우리도 따로 조사를 해야 해."
+
+translate korean grimwald_convo_02_adc66857:
+
+    Fen "그럼... 저에 대한 서류도 있어요?"
+
+translate korean grimwald_convo_02_e336b356:
+
+    Grimwald "있지. 다만 자네 사정이 사정이라 내용이 꽤 빈약해. 내가 지금 여기 온 이유 중 하나도 그거야."
+
+translate korean grimwald_convo_02_03127cf2:
+
+    Grimwald grin "그렇다고 오해하진 말게. 정말 돕고 싶어서 온 거야. 자네 과거를 더 알게 되면 기억을 되찾는 열쇠가 될지도 모르니까."
+
+translate korean fen_tailservice_timidguard_188c9f1c:
+
+    "한가한 오후다. 지금까지 꼬리 서비스 손님이든 아니든 아무도 못 봤다. 그냥 전체적으로 조용한 날인가 보다."
+
+translate korean fen_tailservice_timidguard_8a73043f:
+
+    "계속 기다리는데, 길 아래에서 목소리가 들려 귀가 쫑긋 선다. 소리가 점점 커지더니 골목 입구 앞에서 멈춘다."
+
+translate korean fen_tailservice_timidguard_813a7339:
+
+    "{color=#008ab4}???{/color}" "모르겠어. 날 못생겼다거나 별로라고 생각하면 어떡해?"
+
+translate korean fen_tailservice_timidguard_0d3f46b3:
+
+    "{color=#008ab4}???{/color}" "이런 거... 해 본 경험도 별로 없단 말이야. 그냥 막사로 돌아가자."
 
 translate korean fen_tailservice_timidguard_7ac8ce16:
 
@@ -1483,6 +1743,10 @@ translate korean fen_tailservice_timidguard_7ac8ce16:
 translate korean fen_tailservice_timidguard_10df9886:
 
     "{color=#008ab4}???{/color}" "난 그냥... 하아, 막사로 돌아가고 싶어."
+
+translate korean fen_tailservice_timidguard_4831769f:
+
+    "대화가 잠시 끊기고, 더 잘 들으려고 발끝으로 살금살금 다가간다."
 
 translate korean fen_tailservice_timidguard_5c543185:
 
@@ -1500,57 +1764,853 @@ translate korean fen_tailservice_timidguard_385a6c58:
 
     "{color=#005690}???{/color}" "이 냄새 알아. 끝내주는 시간이 될 거야! 어서 가고, 좀 풀고 오기 전엔 막사로 돌아올 생각도 하지 마!"
 
+translate korean fen_tailservice_timidguard_5e395375:
+
+    "골목 입구 쪽으로 발소리가 다가오자 뒤로 물러선다."
+
+translate korean fen_tailservice_timidguard_6958f654:
+
+    "재빨리 아까 자리로 돌아가 술통 하나에 앉아, 엿듣지 않은 척한다."
+
+translate korean fen_tailservice_timidguard_28538e22:
+
+    "모퉁이를 돌아 나온 건 또 다른 마을 경비병이다. 다른 경비병들보다 키도 체격도 좀 작아 보인다."
+
+translate korean fen_tailservice_timidguard_b928ae47:
+
+    "표준 투구와 제복 차림에, 미늘창을 꼭 붙들고 있다."
+
 translate korean fen_tailservice_timidguard_973e71e9:
 
     TGuard timid stresse "음... 어... 안녕하세요?"
+
+translate korean fen_tailservice_timidguard_2559d160:
+
+    "경비병이 움찔하며 한 발 물러서서 미늘창에 잔뜩 기댄다. 무기를 놓치면 그대로 넘어질 것 같다."
+
+translate korean fen_tailservice_timidguard_b0aa1802:
+
+    TGuard "그래서 저... 음... 저 그거 때문에 왔는데... 그 있잖아요... 아, 아시면 좋겠다."
+
+translate korean fen_tailservice_timidguard_b99d57b4:
+
+    TGuard "아, 맙소사, 너무 창피해."
+
+translate korean fen_tailservice_timidguard_cf843b2b:
+
+    "경비병이 말을 더듬는 걸 보며 고개를 갸웃한다. 무슨 이유에선지 꽤 긴장한 것 같다."
+
+translate korean fen_tailservice_timidguard_fc216eb1:
+
+    "어떻게 다가갈지 재빨리 따져 보고, 천천히 차분하게 가는 게 제일이겠다고 결정한다."
+
+translate korean fen_tailservice_timidguard_df72ae94:
+
+    "술통에서 내려와 경비병에게 다가가자, 그가 살짝 움찔하며 몇 걸음 물러선다. 하지만 침을 꿀꺽 삼키고는 물러서기를 멈추고 당신이 다가오게 둔다."
 
 translate korean fen_tailservice_timidguard_39ab6909:
 
     Fen "안녕, 난 펜이라고 해. 반가워. 꼬리 서비스 받으러 온 거지?"
 
+translate korean fen_tailservice_timidguard_d0593b3b:
+
+    "경비병은 잠시 말을 더듬다가 한숨을 쉬고 땅을 내려다본다. 대답은 짧고 거의 들리지도 않는다."
+
 translate korean fen_tailservice_timidguard_e85438e9:
 
     TGuard timid blush "네, 부탁해요."
+
+translate korean fen_tailservice_timidguard_d84da152:
+
+    "미소 지으며 그의 어깨에 팔을 두르자, 그의 몸이 부르르 떨리는 게 느껴진다. 당장이라도 골목 밖으로 도망칠 것 같다."
+
+translate korean fen_tailservice_timidguard_4cb0f378:
+
+    "그는 숨을 깊이 들이쉬고는 골목 안쪽으로 이끄는 당신을 따른다."
+
+translate korean fen_tailservice_timidguard_e9166c13:
+
+    "안쪽에 도착하자, 그의 손에서 미늘창을 살며시 떼어 내 벽에 기대 둔다."
+
+translate korean fen_tailservice_timidguard_382d990e:
+
+    "경비병 쪽으로 돌아보니, 그가 초조하게 발을 동동 구르며 계속 손을 비비고 있어서 살짝 웃음이 난다."
+
+translate korean fen_tailservice_timidguard_41abe73f:
+
+    Fen "맞혀 볼까, 이런 거 처음이지?"
+
+translate korean fen_tailservice_timidguard_4c8c48ff:
+
+    "그가 발 구르기를 멈추고 당신을 올려다본다. 투구를 썼는데도 얼굴이 새빨개진 게 보인다."
+
+translate korean fen_tailservice_timidguard_e92e84f8:
+
+    TGuard "아니에요! 아니, 맞는데, 그러니까... 아, 이런, 저 완전 한심하다고 생각하시겠죠."
+
+translate korean fen_tailservice_timidguard_9d27033f:
+
+    "그의 허리에 팔을 둘러 가까이 끌어당긴다. 그는 몇 번 끽끽대지만 계속하게 둔다."
+
+translate korean fen_tailservice_timidguard_8f553779:
+
+    Fen "야, 너무 긴장하지 마."
+
+translate korean fen_tailservice_timidguard_ef51397a:
+
+    "그가 당신 쪽으로 몸을 돌려 허리에 팔을 감는다. 몸을 기울이자 투구가 당신 가슴에 닿고, 그가 한숨을 쉰다."
+
+translate korean fen_tailservice_timidguard_76dbbc06:
+
+    TGuard "아니, 그러니까... 저 처음이라고요."
+
+translate korean fen_tailservice_timidguard_81441bcf:
+
+    TGuard "저기... 리드해 주실 수 있어요?"
 
 translate korean fen_tailservice_timidguard_b33adb6d:
 
     Fen "…"
 
+translate korean fen_tailservice_timidguard_e9723244:
+
+    "물론 할 수 있다. 시간 낭비하지 않기로 하고 경비병의 바지 속으로 곧장 손을 밀어 넣는다."
+
+translate korean fen_tailservice_timidguard_9bb54811:
+
+    "그가 놀라 헉 하는 소리가 들리고, 곧이어 당신도 놀라 헉 한다. 손에 아주 두꺼운 자지가 잡힌다."
+
+translate korean fen_tailservice_timidguard_d56ce0de:
+
+    "몇 번 쥐어 주자 손안에서 단단해지는 게 느껴진다. 이 친구, 바지 속에 꽤 대단한 무기를 품고 있었나 보다."
+
+translate korean fen_tailservice_timidguard_ace2cb84:
+
+    "애타는 신음이 새어 나오고, 경비병은 당신 손길 아래 몸을 꼬며 혀를 늘어뜨린 채 거칠게 헐떡인다."
+
+translate korean fen_tailservice_timidguard_f6a49cf2:
+
+    "곧 그를 완전히 세워 놓고 손을 뺀다."
+
+translate korean fen_tailservice_timidguard_f2513d7f:
+
+    Fen "와..."
+
+translate korean fen_tailservice_timidguard_5d3824c3:
+
+    "경비병의 튜닉 앞이 커다랗게 텐트를 치고 있고, 그가 당신을 똑바로 올려다본다. 투구 때문에 눈은 안 보이지만, 입술이 살짝 떨리는 건 보인다."
+
+translate korean fen_tailservice_timidguard_3989cc3a:
+
+    TGuard "이... 이거 괜찮아요?"
+
+translate korean fen_tailservice_timidguard_da5ebda5:
+
+    "그냥 고개를 끄덕이고 그를 꽉 끌어안는다."
+
+translate korean fen_tailservice_timidguard_611ac357:
+
+    "당신 것도 이제 단단해져서, 바지 천 너머로 그의 것에 비벼 댄다."
+
+translate korean fen_tailservice_timidguard_bd8a3069:
+
+    "그의 자지가 마주 밀어 오자 숨이 깊어진다."
+
+translate korean fen_tailservice_timidguard_d329fa70:
+
+    TGuard "이거... 이거 느낌이..."
+
+translate korean fen_tailservice_timidguard_642a8a69:
+
+    "그의 말이 만족스러운 웅얼거림으로 흐려지자 당신은 씩 웃는다. 아직 좀 소심하긴 해도 확실히 즐기고 있는 모양이다."
+
+translate korean fen_tailservice_timidguard_523be467:
+
+    "다시 그의 바지 속으로 손을 넣어 자지를 쥐고 몇 번 당긴다. 한 번 훑을 때마다 그가 낑낑대며 떨고, 헐떡임이 더 거세진다."
+
+translate korean fen_tailservice_timidguard_1e0acb1e:
+
+    Fen "좋지?"
+
+translate korean fen_tailservice_timidguard_33f96439:
+
+    TGuard "네... 네... 네"
+
+translate korean fen_tailservice_timidguard_7463b946:
+
+    "비어 있는 손으로 자기 바지를 내려 자지를 꺼내자, 튀어나오는 순간 그가 휘파람을 부는 소리가 들린다."
+
 translate korean fen_tailservice_timidguard_a94348d9:
 
     TGuard "우와…"
+
+translate korean fen_tailservice_timidguard_72405bd7:
+
+    "킥킥 웃으며 경비병의 자지를 바지에서 꺼내자, 이번엔 당신이 휘파람을 불 차례다."
+
+translate korean fen_tailservice_timidguard_a6aaac6a:
+
+    Fen "오, 와."
+
+translate korean fen_tailservice_timidguard_80664331:
+
+    "지금까지 본 것 중 제일 크진 않지만, 당신 것보다 조금 더 크다."
+
+translate korean fen_tailservice_timidguard_45a9d8b3:
+
+    "이렇게 작은 체구의 늑대한테 달려 있으니 더 커 보인다. 손을 내려 그의 불알을 감싸 쥐자 그가 살짝 움찔하더니 곧 만족스럽게 신음한다."
+
+translate korean fen_tailservice_timidguard_533a3ae9:
+
+    "불알을 살짝 위아래로 튕겨 보며 얼마나 꽉 차고 묵직한지 감탄한다. 이 경비병이 혼자서는 얼마나 푸는지 궁금해진다."
+
+translate korean fen_tailservice_timidguard_3edeebc7:
+
+    Fen "그래서... 자주 안 빼나 봐?"
+
+translate korean fen_tailservice_timidguard_c5a6c994:
+
+    "당신 가슴에 얼굴을 파묻고 있어서 표정은 안 보이지만, 더 빨개졌을 게 뻔하다."
+
+translate korean fen_tailservice_timidguard_1a33cd6b:
+
+    TGuard "아뇨. 다른 경비병들 있는 데선 하기 싫어서요. 아마... 지난주였나?"
+
+translate korean fen_tailservice_timidguard_a1758f00:
+
+    "이거 엄청나게 쏟아지겠다. 어디에 받고 싶은지는 이미 정했는데, 얼마나 빨리 거기까지 갈지가 문제다. 몰아붙이면 꽤 금방 쌀 것 같다."
+
+translate korean fen_tailservice_timidguard_3340c4c2:
+
+    "너무 시간 끌지 않기로 한다."
+
+translate korean fen_tailservice_timidguard_7e08f50f:
+
+    "두 자지를 한 손에 감싸 쥐고 경비병과 비비기 시작한다."
+
+translate korean fen_tailservice_timidguard_6e0bfe65:
+
+    "그의 자지가 당신 것에 비벼지면서 곧 그의 쿠퍼액으로 손과 자지가 미끈해지고, 그가 준비됐다는 걸 안다."
+
+translate korean fen_tailservice_timidguard_7e08f50f_1:
+
+    "두 자지를 한 손에 감싸 쥐고 경비병과 비비기 시작한다."
+
+translate korean fen_tailservice_timidguard_d31d84f8:
+
+    "그의 자지가 당신 것에 비벼지면서 곧 그의 쿠퍼액으로 손과 자지가 미끈해진다."
+
+translate korean fen_tailservice_timidguard_0fda65d8:
+
+    "그의 한 손을 잡아 당신 사타구니로 내리고, 자지 위에 올려 둔다."
+
+translate korean fen_tailservice_timidguard_7dda5ecd:
+
+    "그의 손가락을 살며시 감아 쥐게 하고 용기를 북돋는 말을 건넨다."
+
+translate korean fen_tailservice_timidguard_d646e431:
+
+    Fen "해 봐, 괜찮아."
+
+translate korean fen_tailservice_timidguard_625cb31c:
+
+    "그가 수줍게 고개를 끄덕이고, 곧 천천히 당신 것을 훑기 시작한다."
+
+translate korean fen_tailservice_timidguard_59bd2020:
+
+    "그의 손이 자지를 따라 오르내리자 쾌감에 신음하고, 곧 당신도 보답한다."
+
+translate korean fen_tailservice_timidguard_2dcdfe9d:
+
+    "둘이 서로에게 기댄 채 서 있는 동안 경비병의 숨이 더 거칠어지고, 손에 쿠퍼액이 더 많이 뿜어져 나오는 게 느껴진다."
+
+translate korean fen_tailservice_timidguard_6456bd1b:
+
+    TGuard "거의 다..."
+
+translate korean fen_tailservice_timidguard_b6f0dc2e:
+
+    Fen hard hot2 "잠깐, 나... 싸기 전에 빨아 주고 싶어."
+
+translate korean fen_tailservice_timidguard_cce3d9de:
+
+    "그의 앞에 무릎을 꿇고, 다리 뒤쪽을 따라 엉덩이까지 손을 쓸어 올린다."
+
+translate korean fen_tailservice_timidguard_dd3b5d2d:
+
+    "엉덩이를 한 번 꽉 쥐고 나서 그의 자지를 입에 머금는다."
 
 translate korean fen_tailservice_timidguard_de088abd:
 
     TGuard "아…"
 
+translate korean fen_tailservice_timidguard_f236f962:
+
+    "눈을 감고 그 두꺼운 자지를 최대한 깊이 입에 넣는 데 집중한다."
+
+translate korean fen_tailservice_timidguard_67ab5b68:
+
+    "곧 코가 경비병의 음모에 파묻히고, 목구멍이 기분 좋게 늘어나는 게 느껴진다."
+
+translate korean fen_tailservice_timidguard_33ff60cd:
+
+    "손을 올려 당신 목을 통해 경비병의 자지를 쓰다듬으며 그 느낌에 감탄한다."
+
+translate korean fen_tailservice_timidguard_d4f02431:
+
+    "그러고는 뒤로 빼며 눈을 뜬다. 귀두를 핥으며 보니, 경비병이 벽에 두 손을 짚고 기대어 겨우 버티고 있다."
+
+translate korean fen_tailservice_timidguard_aaca94be:
+
+    "당신 때문에 경비병이 저렇게 휘청거린다는 사실에 뿌듯함이 치밀어, 곧장 다시 달려든다."
+
+translate korean fen_tailservice_timidguard_9f1abfe4:
+
+    "혀가 그의 자지를 따라 오르내리며 기둥을 휘감고, 묵직한 불알을 핥는다."
+
+translate korean fen_tailservice_timidguard_e7c66384:
+
+    "불쌍한 경비병을 계속 애태우자 곧 헐떡임과 낑낑거림이 절정에 이른다."
+
+translate korean fen_tailservice_timidguard_917ef723:
+
+    "뒤로 물러나 경비병에게 윙크하고는, 마지막으로 천천히 그의 자지를 삼킨다."
+
+translate korean fen_tailservice_timidguard_281e263a:
+
+    "다시 목구멍이 가득 차는 게 느껴지자, 손으로 그의 불알을 주무르며 곧 일어날 일을 기다린다."
+
+translate korean fen_tailservice_timidguard_b476f3d7:
+
+    "아니나 다를까 경비병이 쉰 소리를 낸다."
+
+translate korean fen_tailservice_timidguard_98f448cd:
+
+    TGuard "싼다...!!" with vpunch
+
+translate korean fen_tailservice_timidguard_d102e0bb:
+
+    "경비병의 정액이 목구멍 안쪽을 때리는 게 느껴지고, 따라잡으려고 최대한 빨리 삼킨다."
+
+translate korean fen_tailservice_timidguard_b66064c3:
+
+    "머리를 조금 빼려는데, 경비병이 당신 뒤통수에 손을 얹어 꼼짝 못 하게 붙잡고 있다는 걸 깨닫는다."
+
+translate korean fen_tailservice_timidguard_3f3ca24a:
+
+    "다 받아 내지 못할까 봐 걱정되는데, 그때 멈추더니 경비병의 손이 툭 떨어지고 그가 당신 위로 축 늘어진다."
+
+translate korean fen_tailservice_timidguard_bf01ccec:
+
+    TGuard "내, 내가... 방금 그걸 했다니 믿기지가 않아요."
+
+translate korean fen_tailservice_timidguard_57850784:
+
+    "뒤로 기대며 그의 자지를 천천히 목에서 빼낸다. 그가 숨을 고르는 동안 일어서서 그의 목덜미에 살짝 얼굴을 비비며 기대게 해 준다."
+
+translate korean fen_tailservice_timidguard_9a28130a:
+
+    "손을 내려 당신 자지와 경비병의 자지를 함께 쥐고 맞댄다."
+
+translate korean fen_tailservice_timidguard_ff093d47:
+
+    "경비병이 놀라 깨갱거리는 사이, 재빨리 둘을 한꺼번에 쓰다듬기 시작한다."
+
+translate korean fen_tailservice_timidguard_a6e8a04c:
+
+    "자극이 계속되자 경비병이 낑낑대고, 하려던 말이 뭐든 알아들을 수 없는 소리로 무너진다."
+
+translate korean fen_tailservice_timidguard_762f14a8:
+
+    "당신도 절정이 차오르는 게 느껴져 속도를 올린다. 몸을 붙잡는 힘이 더 세지고, 경비병의 목덜미에 얼굴을 파묻는다."
+
+translate korean fen_tailservice_timidguard_a2f376ff:
+
+    Fen "으르르!!" with vpunch
+
+translate korean fen_tailservice_timidguard_c546ed93:
+
+    "크게 으르렁거리며 싸고, 둘에게서 비껴 쏘아진 정액이 벽에 철퍽 튀는 걸 본다."
+
+translate korean fen_tailservice_timidguard_6efdc8d5:
+
+    "황홀감이 가라앉기 시작하자, 떨고 있는 경비병을 안은 채 그냥 서 있는다."
+
+translate korean fen_tailservice_timidguard_a46089b1:
+
+    Fen "괜찮아?"
+
+translate korean fen_tailservice_timidguard_e25e474b:
+
+    TGuard "그런 것 같아요... 네."
+
+translate korean fen_tailservice_timidguard_4efa2937:
+
+    "물러나서 경비병이 장비를 챙기게 두지만, 그의 자지는 여전히 바지 앞에 텐트를 치고 있다."
+
+translate korean fen_tailservice_timidguard_3b7f5c6d:
+
+    "당신이 쳐다보는 걸 알아챈 그가 수줍게 돌아서서, 당신이 세워 둔 미늘창을 집어 든다."
+
+translate korean fen_tailservice_timidguard_a472b49a:
+
+    TGuard "고마워요. 음... 여기요?"
+
+translate korean fen_tailservice_timidguard_93fb3de2:
+
+    "그가 작은 주머니를 내밀고, 당신은 받아 든다."
+
+translate korean fen_tailservice_timidguard_a2424522:
+
+    "서비스 값으로 20코인을 받았다."
+
+translate korean fen_tailservice_timidguard_17949653:
+
+    "경비병이 잠시 멈추고 땅을 내려다본다. 그러다 마침내 수줍은 미소를 지으며 당신을 다시 본다."
+
 translate korean fen_tailservice_timidguard_ac252ac2:
 
     TGuard timid smile "좋아요."
+
+translate korean fen_tailservice_timidguard_c1b23791:
+
+    "그가 골목 아래로 빠르게 걸어간다. 꼬리가 살짝 흔들리는 게 보인다."
 
 translate korean fen_tailservice_timidguard_93345c80:
 
     TGuard "!?"
 
+translate korean fen_tailservice_timidguard_158be03f:
+
+    "당신이 윙크하자 그가 살짝 떨더니, 곧 진정하고 골목 아래로 빠르게 걸어간다."
+
+translate korean fen_tailservice_timidguard_88710c3a:
+
+    "그런데 꼬리가 미친 듯이 흔들리는 게 보인다."
+
+translate korean fen_tailservice_timidguard2_62dbec06:
+
+    "날이 좀 쌀쌀하고 흐리고 음침하다. 오늘 여기 나온 게 잘한 건지 모르겠다."
+
+translate korean fen_tailservice_timidguard2_0a58da57:
+
+    "머리를 벽에 기대고 눈을 감는다. 누가 골목에 들어오면 예민한 귀가 알려 줄 거라 믿으면서."
+
+translate korean fen_tailservice_timidguard2_d1b93a86:
+
+    "자기도 모르게 꾸벅 잠이 든다."
+
 translate korean fen_tailservice_timidguard2_b33adb6d:
 
     Fen "…"
+
+translate korean fen_tailservice_timidguard2_4b7a4999:
+
+    "얼마나 잤는지 모르겠지만, 여러 사람 목소리에 화들짝 깬다."
+
+translate korean fen_tailservice_timidguard2_b13e7226:
+
+    "눈을 떠 보니 아무도 안 보이지만, 골목 입구 모퉁이 바로 너머에 몇 사람이 서 있다는 걸 안다."
+
+translate korean fen_tailservice_timidguard2_ef3ff5f0:
+
+    "{color=#005690}???{/color}" "야, 좀. 지난번에 진짜 좋았다고, 또 하고 싶다고 네 입으로 그랬잖아. 근데 왜 이제 와서 겁먹는 건데?"
+
+translate korean fen_tailservice_timidguard2_8929f509:
+
+    "{color=#008ab4}???{/color}" "그냥 착하게 대해 준 걸지도 몰라. 내 말은, 나 같은 왜소한 놈을 진짜 매력 있다고 생각할 리가 없잖아."
+
+translate korean fen_tailservice_timidguard2_8be182aa:
+
+    "귀를 기울여 보니 낯익은 목소리다. 어디서 들었는지 떠올리려는데, 또 다른 목소리가 끼어든다."
+
+translate korean fen_tailservice_timidguard2_65a1e7a2:
+
+    "{color=#055d80}???{/color}" "가."
+
+translate korean fen_tailservice_timidguard2_93e53d4f:
+
+    "{color=#008ab4}???{/color}" "알았어, 알았다고. 밀어붙일 거 없잖아. 그 사람 거기 있는 거 확실해?"
 
 translate korean fen_tailservice_timidguard2_b759f894:
 
     "{color=#055d80}???{/color}" "응."
 
+translate korean fen_tailservice_timidguard2_3d06c1b5:
+
+    "{color=#005690}???{/color}" "알아, 너 좀 수줍은 거. 그래서 그 사람이 오늘 일하는 거 보고 네가 부탁한 대로 데리러 온 거잖아. 이제 그만 미적대고 들어가서 즐겨!"
+
+translate korean fen_tailservice_timidguard2_600aa2f3:
+
+    "{color=#008ab4}???{/color}" "간다, 간다고. 참 나."
+
+translate korean fen_tailservice_timidguard2_4a5c16a8:
+
+    "마을 경비병 하나가 모퉁이를 천천히 돌아 골목 안쪽, 당신 쪽으로 걸어온다."
+
+translate korean fen_tailservice_timidguard2_2e858f47:
+
+    "이 사람 기억난다. 체구 작고, 수줍음 많고, 당신보다 자지가 큰 그 경비병."
+
+translate korean fen_tailservice_timidguard2_00292ea5:
+
+    "지난번 일을 떠올리며 씩 웃고, 이 소심한 경비병이 이번엔 더 해 볼 마음이 있는지 궁금해진다."
+
+translate korean fen_tailservice_timidguard2_0211e92a:
+
+    "그가 천천히 다가와 미늘창에 기댄 채 몇 걸음 앞에서 멈추는 걸 보며 씩 웃는다. 술통에서 살며시 내려와 천천히 그에게 걸어간다."
+
+translate korean fen_tailservice_timidguard2_11a637a2:
+
+    "오늘은 빙빙 돌리지 않기로 한다."
+
+translate korean fen_tailservice_timidguard2_dc0fc111:
+
+    "다가가 그의 손에서 미늘창을 살며시 떼어 벽에 기대 두고는, 그대로 경비병을 번쩍 안아 든다."
+
+translate korean fen_tailservice_timidguard2_2ab9cad2:
+
+    "그가 놀라 끽 소리를 내고, 당신은 돌아서서 아까 앉아 있던 술통 위에 그를 앉힌다."
+
+translate korean fen_tailservice_timidguard2_53b0376a:
+
+    "그가 말을 더듬기 시작하고, 이렇게 가까이 있으니 떨림이 고스란히 느껴진다. 그에게 미소 지으며 옷을 벗기기 시작한다."
+
+translate korean fen_tailservice_timidguard2_77a164ab:
+
+    "먼저 겉옷을 벗기고, 곧바로 튜닉도 벗긴다."
+
+translate korean fen_tailservice_timidguard2_6e2aa131:
+
+    "그의 날씬하고 탄탄한 몸에 감탄하며 휘파람을 불자, 그가 두 손으로 얼굴을 가린다."
+
+translate korean fen_tailservice_timidguard2_1150a8db:
+
+    "당신으로선 오히려 좋다. 그 덕에 그가 막지 못하는 사이 속옷을 확 벗겨 나머지 옷과 함께 바닥에 떨어뜨린다."
+
+translate korean fen_tailservice_timidguard2_6f6513e7:
+
+    "축 늘어진 자지가 다리 사이에 놓여 있고, 살짝 움찔거리는 게 보인다."
+
+translate korean fen_tailservice_timidguard2_f2acc559:
+
+    "당신도 옷을 벗기 시작한다. 경비병을 애태우며, 천천히 일부러."
+
+translate korean fen_tailservice_timidguard2_47640de1:
+
+    "먼저 셔츠를 머리 위로 벗어 옆에 떨어뜨린다. 몸을 숙여 경비병의 얼굴을 가슴 사이에 묻는다."
+
+translate korean fen_tailservice_timidguard2_0d56d449:
+
+    Fen "숨 깊이 들이쉬고, 즐겨."
+
+translate korean fen_tailservice_timidguard2_3e5a0165:
+
+    "경비병은 말을 더듬다가 짧게 대답한다."
+
+translate korean fen_tailservice_timidguard2_206cc2a4:
+
+    TGuard "네, 넵."
+
+translate korean fen_tailservice_timidguard2_bfac4c63:
+
+    "씩 웃으며 그의 반응을 지켜보는 채로 바지와 속옷을 천천히 내린다."
+
+translate korean fen_tailservice_timidguard2_5a848024:
+
+    "내릴수록 그의 자지가 움찔하며 부풀어 오르고, 발을 빼낼 즈음엔 완전히 선 채 거칠게 헐떡이고 있다."
+
+translate korean fen_tailservice_timidguard2_0310252f:
+
+    "다가가 그의 다리를 잡고 벌리자, 그가 술통 위에서 살짝 미끄러지며 구멍이 드러난다."
+
+translate korean fen_tailservice_timidguard2_c087da58:
+
+    "입맛을 다시며 다가서자 경비병이 초조하게 낑낑댄다."
+
+translate korean fen_tailservice_timidguard2_486252aa:
+
+    "그의 소심함이 꽤 귀엽다. 고개를 숙인 걸 보니 당신 사타구니를 쳐다보고 있는 게 분명하고, 당신이 주려는 걸 원하는 것도 분명하다."
+
+translate korean fen_tailservice_timidguard2_8c64d490:
+
+    "슬쩍 자세를 고쳐 보자 곧바로 낑낑대는 소리가 나서, 그의 시선이 어디 있는지 확인된다."
+
+translate korean fen_tailservice_timidguard2_7a12e249:
+
+    "그에게 다가가 최대한 가까이 서서, 그가 꼭 쥔 미늘창을 대놓고 쳐다보며 헛기침한다."
+
+translate korean fen_tailservice_timidguard2_5c7dff31:
+
+    "그가 떨며 낑낑대지만 천천히 미늘창을 벽에 기대 둔다."
+
+translate korean fen_tailservice_timidguard2_f03fead8:
+
+    "무기가 치워지자마자 다가가 몸을 밀착시킨다."
+
+translate korean fen_tailservice_timidguard2_d0f6c725:
+
+    "아무 말도 하지 않자 곧 경비병이 당신을 끌어안고, 손으로 등을 오르내리며 쓰다듬는다."
+
+translate korean fen_tailservice_timidguard2_9df8bfd1:
+
+    "당신도 그의 움직임을 따라 하며 그가 천천히 탐색하게 두고, 둘의 움직임이 하나로 맞아 간다."
+
 translate korean fen_tailservice_timidguard2_9a7a75e8:
 
     "그러다 뭔가 해 보기로 한다. 손을 그의 엉덩이로 내려 꽉 쥔다."
+
+translate korean fen_tailservice_timidguard2_dc8e21a9:
+
+    "그가 숨을 확 들이켜며 뭐라 웅얼거리지만, 곧 그의 손도 당신에게 똑같이 하는 게 느껴진다."
 
 translate korean fen_tailservice_timidguard2_d59171ae:
 
     "이제 그가 당신이 이끄는 대로 따라오자, 그 틈에 손을 그의 바지 속으로 밀어 넣어 맨털을 쓸어내린다."
 
+translate korean fen_tailservice_timidguard2_339a39fd:
+
+    "곧 그의 손도 따라 하는 게 느껴지고, 당신이 다른 손으로도 똑같이 하자 그도 그렇게 한다."
+
+translate korean fen_tailservice_timidguard2_5706df99:
+
+    "이제 그를 최대한 가까이 끌어당겨 꽉 끌어안는다. 거의 곧바로 그도 따라서 팔에 힘을 주는 게 느껴진다."
+
+translate korean fen_tailservice_timidguard2_1405d635:
+
+    "사타구니를 그의 것에 비비기 시작하며, 욱신거리는 자지끼리 문지른다."
+
+translate korean fen_tailservice_timidguard2_c8d180b6:
+
+    TGuard "음흐와... 읏..."
+
+translate korean fen_tailservice_timidguard2_bd101b70:
+
+    Fen "좋아?"
+
+translate korean fen_tailservice_timidguard2_b9d97db4:
+
+    TGuard "네... 네... 넵."
+
+translate korean fen_tailservice_timidguard2_98e1028b:
+
+    "둘은 계속한다. 비비고, 쥐고, 헐떡이고, 으르렁대며."
+
+translate korean fen_tailservice_timidguard2_d86fc4c2:
+
+    "천천히 경비병을 아까 앉아 있던 술통 쪽으로 몰아간다."
+
+translate korean fen_tailservice_timidguard2_c38633cd:
+
+    "그가 술통에 부딪히는 게 느껴지자, 그의 바지에서 손을 빼고 그를 들어 올린다."
+
 translate korean fen_tailservice_timidguard2_67a8760b:
 
     "경비병이 놀라 비명을 지르는 사이, 그를 술통 위에 앉히고 한 발 물러선다. 그의 손이 당신 바지에서 빠져나가는 게 느껴진다."
+
+translate korean fen_tailservice_timidguard2_6d7ab23f:
+
+    "이제 꽉 낀 그의 바지에 커다란 텐트가 쳐진 걸 보고 만족스럽게 고개를 끄덕인다."
+
+translate korean fen_tailservice_timidguard2_6caa5764:
+
+    "그에게 미소 지으며 옷을 벗기기 시작한다. 먼저 겉옷을 벗기고, 곧바로 튜닉도 벗긴다."
+
+translate korean fen_tailservice_timidguard2_6e2aa131_1:
+
+    "그의 날씬하고 탄탄한 몸에 감탄하며 휘파람을 불자, 그가 두 손으로 얼굴을 가린다."
+
+translate korean fen_tailservice_timidguard2_5b067a5e:
+
+    "당신으로선 오히려 좋다. 그 덕에 그가 막지 못하는 사이 바지와 속옷을 잡아 확 벗겨 나머지 옷과 함께 바닥에 떨어뜨린다."
+
+translate korean fen_tailservice_timidguard2_eb044745:
+
+    "꺼내자마자 단단한 자지가 그의 배를 철썩 치고, 당신을 향해 욱신거린다."
+
+translate korean fen_tailservice_timidguard2_f2acc559_1:
+
+    "당신도 옷을 벗기 시작한다. 경비병을 애태우며, 천천히 일부러."
+
+translate korean fen_tailservice_timidguard2_47640de1_1:
+
+    "먼저 셔츠를 머리 위로 벗어 옆에 떨어뜨린다. 몸을 숙여 경비병의 얼굴을 가슴 사이에 묻는다."
+
+translate korean fen_tailservice_timidguard2_8056d9a4:
+
+    Fen "숨 깊이 들이쉬고, 즐겨. 오늘 진짜 기분 좋게 해 줄게."
+
+translate korean fen_tailservice_timidguard2_3e5a0165_1:
+
+    "경비병은 말을 더듬다가 짧게 대답한다."
+
+translate korean fen_tailservice_timidguard2_5b74d136:
+
+    TGuard "넵."
+
+translate korean fen_tailservice_timidguard2_bfac4c63_1:
+
+    "씩 웃으며 그의 반응을 지켜보는 채로 바지와 속옷을 천천히 내린다."
+
+translate korean fen_tailservice_timidguard2_29921bcf:
+
+    "내릴수록 그의 자지가 움찔하며 욱신거리고, 발을 빼낼 즈음엔 쿠퍼액을 흘리며 거칠게 헐떡이고 있다."
+
+translate korean fen_tailservice_timidguard2_0310252f_1:
+
+    "다가가 그의 다리를 잡고 벌리자, 그가 술통 위에서 살짝 미끄러지며 구멍이 드러난다."
+
+translate korean fen_tailservice_timidguard2_c087da58_1:
+
+    "입맛을 다시며 다가서자 경비병이 초조하게 낑낑댄다."
+
+translate korean fen_tailservice_timidguard2_c50f27c6:
+
+    "경비병 앞에 서 있자, 그의 가슴에서 심장이 쿵쾅대는 소리가 들리는 것만 같다."
+
+translate korean fen_tailservice_timidguard2_def1620d:
+
+    "이제 그는 온전히 당신 것이다."
+
+translate korean tailservice_timidguard_sex_8c881d5d:
+
+    "이 귀여운 늑대에게 씨를 뿌려 주고 싶어진다."
+
+translate korean tailservice_timidguard_sex_3c3e178d:
+
+    "다리를 벌리고 구멍을 당신 쪽으로 드러낸 채 앉아 있는 그를 보니, 그게 맞는 선택이라는 확신이 든다."
+
+translate korean tailservice_timidguard_sex_8e896b32:
+
+    "무릎을 꿇고 그의 다리를 어깨에 걸친 다음, 회음부에 코를 묻는다. 그가 꿈틀대며 끽끽대는 사이 핥기 시작한다."
+
+translate korean tailservice_timidguard_sex_3eece00e:
+
+    "혀가 한 번 지나갈 때마다 경비병이 경련하고, 곧 애타는 낑낑거림이 점점 커진다."
+
+translate korean tailservice_timidguard_sex_e9037d9e:
+
+    Fen "안달 났네? 내가... 해 줄까?"
+
+translate korean tailservice_timidguard_sex_d1f2fee7:
+
+    "잠시 침묵이 흐르고 조용한 속삭임이 들리는데, 목소리에 부끄러움이 묻어난다."
+
+translate korean tailservice_timidguard_sex_9b447bf1:
+
+    TGuard "제발요."
+
+translate korean tailservice_timidguard_sex_602ab381:
+
+    "고개를 끄덕이고, 혀로 그의 구멍을 계속 공략한다."
+
+translate korean tailservice_timidguard_sex_45e80b01:
+
+    "곧 손가락 하나를 천천히 밀어 넣으며 조금이라도 풀어 주려고 애쓴다."
+
+translate korean tailservice_timidguard_sex_1fa8b280:
+
+    "몇 분 걸리지만 결국 손가락 두 개가 들어가고, 그 정도면 준비가 됐다고 판단한다."
+
+translate korean tailservice_timidguard_sex_db0ab4ea:
+
+    "일어서서 경비병의 골반을 잡고 엉덩이를 당신 쪽으로 끌어당기자, 그의 다리가 당신 가슴과 어깨에 걸쳐진다."
+
+translate korean tailservice_timidguard_sex_1c2c0579:
+
+    "그의 꼬리가 당신 다리를 철썩철썩 치는 게 느껴지고, 떨리는 구멍에 귀두를 갖다 댄다."
+
+translate korean tailservice_timidguard_sex_74c3986f:
+
+    Fen "준비됐어? 천천히 할게. 너무 힘들면 말해."
+
+translate korean tailservice_timidguard_sex_1ecc7b98:
+
+    "경비병은 그저 고개를 끄덕이고 두 손으로 술통 가장자리를 붙잡는다. 발톱이 나무에 박힌다."
+
+translate korean tailservice_timidguard_sex_3953990f:
+
+    "꽉 조인 구멍을 밀기 전에, 잠시 멈춰 그의 몸을 감상한다." with vpunch
+
+translate korean tailservice_timidguard_sex_5ecd0f07:
+
+    "예상대로 버티지만, 계속 힘을 주자 곧 열리기 시작하는 게 느껴진다."
+
+translate korean tailservice_timidguard_sex_72a51499:
+
+    "경비병이 아픈 듯 끽 소리를 내자 멈춘다."
+
+translate korean tailservice_timidguard_sex_d7f84871:
+
+    TGuard "으... 계속해요. 버틸 수 있어요."
+
+translate korean tailservice_timidguard_sex_1cddbee0:
+
+    "당신의 쾌감을 위해서도, 경비병을 위해서도 천천히 나아간다."
+
+translate korean tailservice_timidguard_sex_09299631:
+
+    "조금씩 경비병 안으로 더 깊이 가라앉고, 그 따뜻함과 조임이 놀랄 만큼 기분 좋다."
+
+translate korean tailservice_timidguard_sex_536db834:
+
+    "경비병이 당신 밑에서 꿈틀대지만, 아파하는 소리는 내지 않는 것 같다."
+
+translate korean tailservice_timidguard_sex_2c31adef:
+
+    "오히려 꽤 행복한 소리를 내고 있다."
+
+translate korean tailservice_timidguard_sex_b91cc254:
+
+    TGuard "아... 씨발... 좋아.... 헉... 헉... 너무 좋아... 읍흐..."
+
+translate korean tailservice_timidguard_sex_57268ad3:
+
+    "음, 아주 훌륭하게 해내고 있는 것 같아 다행이네."
+
+translate korean tailservice_timidguard_sex_8d735409:
+
+    "골반이 그의 엉덩이에 닿는 게 느껴지자 씩 웃으며 멈추고, 경비병을 가득 채운 느낌을 즐긴다."
+
+translate korean tailservice_timidguard_sex_35bada2a:
+
+    TGuard "잠깐만요. 숨 좀..."
+
+translate korean tailservice_timidguard_sex_face4230:
+
+    "그의 가슴에 손을 얹고 털 사이로 손가락을 넣어 쓸자, 그가 말을 하다 말고 조용해진다."
+
+translate korean tailservice_timidguard_sex_7e867e70:
+
+    "고개를 끄덕이고 그가 적응하길 기다리자, 잠시 뒤 그가 좀 민망한 듯 헛기침한다."
+
+translate korean tailservice_timidguard_sex_38437e63:
+
+    Fen "준비됐어?"
+
+translate korean tailservice_timidguard_sex_d3d675cb:
+
+    "경비병이 침을 꿀꺽 삼키고 고개를 끄덕인다."
+
+translate korean tailservice_timidguard_sex_22c1a6b6:
+
+    TGuard "아마도... 아뇨, 됐어요."
+
+translate korean tailservice_timidguard_sex_4f55e0b1:
+
+    Fen "좋아."
+
+translate korean tailservice_timidguard_sex_e2a616f8:
+
+    "그 말과 함께 허리를 놀리기 시작한다. 처음엔 천천히, 하지만 아무 항의도 없자 금세 속도를 올린다."
+
+translate korean tailservice_timidguard_sex_f5d0c1d9:
+
+    "곧 골목은 거친 섹스 소리로 가득 찬다. 으르렁거림, 쾌감에 찬 낑낑거림, 그리고 당신 골반이 경비병의 엉덩이에 부딪히는 규칙적인 소리."
+
+translate korean tailservice_timidguard_sex_04f18970:
+
+    "몸을 숙여 그를 두 팔로 감싸 끌어안는다. 그의 팔이 당신을 꽉 붙들고, 그의 머리가 당신 어깨 위에 얹힌다."
 
 translate korean tailservice_timidguard_sex_c3f192df:
 
@@ -1564,13 +2624,25 @@ translate korean tailservice_timidguard_end_c86e34c6:
 
     TGuard "응."
 
+translate korean tailservice_timidguard_end_f01c87e0:
+
+    SGuard stoic grin "좋아."
+
 translate korean tailservice_timidguard_end_a4d3f3e8:
 
     SGuard "아니."
 
+translate korean tailservice_timidguard_end_a2424522:
+
+    "서비스 값으로 20코인을 받았다."
+
 translate korean tailservice_timidguard_end_c86e34c6_1:
 
     TGuard "응."
+
+translate korean tailservice_timidguard_end_a2424522_1:
+
+    "서비스 값으로 20코인을 받았다."
 
 translate korean tailservice_timidguard_end_51cda79a:
 
@@ -1603,6 +2675,10 @@ translate korean grimwald_intro_e79b2801:
 translate korean grimwald_intro_ba7a3874:
 
     Fen "물론 아니지."
+
+translate korean grimwald_intro_8021bd30:
+
+    Gunther "좋아."
 
 translate korean grimwald_intro_5982485c:
 
@@ -1648,6 +2724,10 @@ translate korean grimwald_about_dungeon_53fd160e:
 
     Fen "아…"
 
+translate korean about_Murry_hygiene_a6aaac6a:
+
+    Fen "오, 와."
+
 translate korean about_Murry_hobbies_3969afe5:
 
     Fen "오?"
@@ -1663,6 +2743,22 @@ translate korean Murry_bath_blow_12ac6f5b:
 translate korean Murry_bath_decline_b33adb6d:
 
     Fen "…"
+
+translate korean fen_tailservice_timidguard_78f055cf:
+
+    Fen "안녕, 난 [name]이라고 해. 반가워. 꼬리 서비스 받으러 온 거지?"
+
+translate korean fen_tailservice_timidguard2_8e6a723a:
+
+    "그러다 뭔가 해 보기로 한다. 손을 그의 엉덩이로 내려 꽉 쥔다."
+
+translate korean fen_tailservice_timidguard2_63de77e3:
+
+    "이제 그가 당신이 이끄는 대로 따라오자, 그 틈에 손을 그의 바지 속으로 밀어 넣어 맨털을 쓸어내린다."
+
+translate korean tailservice_bear_top_399fdce5:
+
+    "물건을 감싸는 쾌감에, 매끄럽게 들어가자마자 반사적으로 허리가 뒤로 움찔 빠진다."
 
 translate korean kamau_bond_03_6c968eb1:
 
@@ -5132,6 +6228,10 @@ translate korean khaleb_bond_02a_856d9f62:
 
     Fen shock "!"
 
+translate korean khaleb_bond_02a_8357fb70:
+
+    Fen "아!"
+
 translate korean khaleb_bond_02b_eb6d7171:
 
     Fen "와..."
@@ -5272,6 +6372,10 @@ translate korean terrance_visit_01_403d8eb2:
 
     Gunther stern "하지만…"
 
+translate korean terrance_visit_03_end_f2513d7f:
+
+    Fen "와..."
+
 translate korean terrance_visit_03_end_53fd160e:
 
     Fen "아…"
@@ -5387,6 +6491,14 @@ translate korean about_uriah_drunk_sex_balls_d27eb7d2:
 translate korean about_noa_church_talk_564b8d0f:
 
     Fen "하하! 그거 좋네! 꽤 웃기는 양반이네."
+
+translate korean grimwald_convo_01_80afc263:
+
+    Grimwald angry "실제로 근무 중일 때는 꼬리 서비스 하지 말라고 일러 뒀어요."
+
+translate korean fen_tailservice_stoicguard_bb047cc8:
+
+    "그가 당신 바지 뒤춤을 잡아 확 끌어내려 뒷구멍을 드러낸다."
 
 translate korean lunch_service_marcus_c65e9f3e:
 
@@ -6312,9 +7424,37 @@ translate korean odachi_bond_02_1f02d8d5:
 
     "아렉이 감각을 충분히 차단해서 완전히 무너지지 않을 방법을 찾았다고 생각한 순간, 오다치가 키스를 끊고 하이에나의 가슴에 주둥이를 파묻으며 또 한 번 그를 놀라게 한다."
 
+translate korean odachi_bond_02_0ba03fd3:
+
+    Arek "아우우우우우!!"
+
+translate korean odachi_bond_02_654e8f2f:
+
+    Trei "내가 고삐를 넘겨주는 타입은 아니거든, 알지—아앗!"
+
+translate korean odachi_bond_02_9073ff8e:
+
+    "상대를 붙잡아 둔 채 거의 누운 자세로 하기가 쉬워 보이진 않지만, 트레이의 물건이 뻣뻣하게 까딱이는 걸 보면 그에게도 확실히 뭔가 오는 모양이다."
+
+translate korean odachi_bond_02_708f25eb:
+
+    "사무라이가 방금 벌인 격렬한 집단 섹스로 조금이라도 지쳤다 해도, 얼굴과 어깨에 땀이 흐르는 것 말고는 티가 안 난다."
+
+translate korean odachi_bond_02_4e87a4a6:
+
+    "그런데 그와 동시에, 아래쪽에서 묘하게 축축한 느낌이 든다. 엿듣는 동안 바지 앞섶에 꽤 눈에 띄는 젖은 자국이 생겨 버린 모양이다..."
+
 translate korean odachi_bond_02_930d846f:
 
     Gunther "[name]!"
+
+translate korean odachi_bond_02_1246504e:
+
+    Gunther "알 바 아냐! 준비하고 이 주문들 전부 받아! 나 바에 줄 선 손님들한테 돌아가야 하거든."
+
+translate korean Murry_gunther_history_eee6ddac:
+
+    Murry smile "그리고 그릇이 늘어난 게 자네 때문이라고 들었네."
 
 translate korean Murry_gunther_history_60fb17ea:
 
@@ -6328,6 +7468,10 @@ translate korean marcus_talk_01_2b2d2856:
 
     "곧 공개 예정"
 
+translate korean bathhouse_common_common_4a6b745e:
+
+    "익숙한 푸른 수달이 탕에서 일어나 두 팔을 높이 들고 시원하게 기지개를 켠다."
+
 translate korean about_odachi_hygiene_b7253dff:
 
     Odachi naked normal "흐음..."
@@ -6336,17 +7480,37 @@ translate korean about_odachi_hygiene_b0e4d461:
 
     Odachi naked smile "너는?"
 
+translate korean bathhouse_odachi_end_dff36ef0:
+
+    "탕 가에서 혼자 안개를 상대로 섀도복싱을 하는 나일이 보인다."
+
 translate korean about_niall_bathhouse_5c1f2b73:
 
     Niall naked smile "네!"
+
+translate korean about_niall_hygiene_74833473:
+
+    Niall "그리고 꽤 깨끗할 때도, 반들반들한 광이 계속 나도록 보통은 한 번 더 잘 닦아 주는 걸 좋아하지."
 
 translate korean about_niall_bath_company_67f966f1:
 
     Niall naked blush "저, 정말요?"
 
+translate korean bathhouse_luxury_common_b995c5c4:
+
+    "작은 탁자들 위엔 반짝이는 과일이 담긴 그릇과 물병, 잔이 놓여 있다."
+
 translate korean bathhouse_private_b54595d7:
 
     Fen naked hot2 "네!"
+
+translate korean bathhouse_private_bf9d631e:
+
+    "안마사가 당신 가슴 위로 손을 미끄러뜨려 가슴 근육을 꽉 주무른다."
+
+translate korean lunch_service_17bbaa7e:
+
+    Gunther "응, 그런 거. 가게 열기 전에 정리 돕는 대신 할 수 있는 거지."
 
 translate korean fen_rest_01_176a39a0:
 
@@ -6700,6 +7864,14 @@ translate korean terrance_bond_02_489fe8cd:
 
     Terrance "나머진 혼자 할 수 있는데, 솔직히 누가 해 주면 더 편하긴 해."
 
+translate korean odachi_event_01_638f9d5c:
+
+    "오소리" "그래서—그래서 내가 그랬지, 내가 니 딸들 임신시킬까 봐 뭘 그렇게 쫄아?"
+
+translate korean odachi_event_01_9e7f0632:
+
+    "사냥개" "그 영감한테 이렇게 했어야지, 날 늑대 소굴에 던져 봐, 늑대들이 임신해서 돌아올 테니까!"
+
 translate korean odachi_event_01_d94d4cbb:
 
     Odachi smile "맥주, 좋아할 거야."
@@ -6708,9 +7880,29 @@ translate korean odachi_event_01_de3b78ea:
 
     Fen smile "좋네요! 주문하신 거 금방 가져올게요."
 
+translate korean odachi_bond_02a_546c6d64:
+
+    "먼 창문 몇 곳에서 새어 나오는 불빛이 띄엄띄엄 비추는 어두운 밤안개 말고는 아무것도 보이지 않고, 등 뒤 주점의 소란 말고는 아무것도 들리지 않는다."
+
+translate korean odachi_bond_02a_36f9691b:
+
+    "최근에야 사무라이 친구가 그저 주점 단골 이상의 사람이라는 걸 알게 된 것 같았지만..."
+
+translate korean odachi_bond_02a_ef3c84dd:
+
+    "그에게서 이런 모습을 보게 될 줄은 꿈에도 몰랐다..."
+
 translate korean odachi_bond_02a_6563c489:
 
     Arek "야, 형. 나 탓하지 마. 진짜 은밀한 데 찾으라고 한 건 형이잖아. 난 해냈고."
+
+translate korean odachi_bond_02a_ffaadfba:
+
+    "이제 허리 아래로 홀딱 벗은 둘은 이미 발기한 채로 반대편에서 검객에게 다가간다."
+
+translate korean odachi_bond_02a_3b1fd3c0:
+
+    "그와 거의 동시에, 그가 손을 올려 사냥개의 길고 검은 자지를 쥔다."
 
 translate korean odachi_bond_02a_8f478580:
 
@@ -6720,13 +7912,37 @@ translate korean odachi_bond_02a_8d55441a:
 
     Khaleb naked smile "근데 내가 추가 제안 하나 하면 어때, 똑똑이?"
 
+translate korean odachi_bond_02a_8b9a227a:
+
+    "정신 차려 보니, 그가 아렉의 다리를 잡아 땅에서 번쩍 들어 올렸다." with vpunch
+
+translate korean odachi_bond_02a_f6458e39:
+
+    "상대가 놀라 입을 떡 벌린 틈을 타 길고 질척한 키스로 끌어당기고, 팔로는 그를 계속 들어 올린 채로..."
+
+translate korean odachi_bond_02a_11d5a78a:
+
+    "...아래에선 아렉의 벌어진 다리 사이에 딱 맞는 각도로 자지를 갖다 댄다."
+
 translate korean odachi_bond_02a_b1d16490:
 
     "그동안 둘의 혀는 서로 엉켜 뒤엉키고 주무른다."
 
+translate korean odachi_bond_02a_55e7734e:
+
+    Arek "아우우우우우!!" with vpunch
+
+translate korean odachi_bond_02a_292f67a6:
+
+    "-아앗!"
+
 translate korean odachi_bond_02a_930d846f:
 
     Gunther "[name]!"
+
+translate korean odachi_bond_02b_8c2e3f5d:
+
+    Odachi "오늘 보니 자네는 우리말을 나보다 더 못하는 것 같아서."
 
 translate korean odachi_bond_02b_7c7f10ba:
 
@@ -6743,6 +7959,18 @@ translate korean odachi_bond_02b_7a7e3fee:
 translate korean odachi_bond_02b_a92082c6:
 
     Fen stern "…"
+
+translate korean odachi_bond_02b_c61fa2f8:
+
+    Gunther "{sc=1.5}{b}{size=50}펜!!!{/size}{/b}{sc}" with vpunch
+
+translate korean khaleb_event_01_0d9bf5f3:
+
+    "칼렙이 손을 뻗어 헬하운드의 젖꼭지 하나를 잡고, 낑낑댈 만큼 세게 비튼다."
+
+translate korean khaleb_event_01_a24cc078:
+
+    "그들이 눈빛을 주고받고, 헬하운드는 킥킥대며 엄지로 당신을 가리키기까지 한다."
 
 translate korean khaleb_event_01_0710c2cb:
 
@@ -6844,33 +8072,1205 @@ translate korean fen_tailservice_fussyguard_263243ac:
 
     "…마지막으로 속옷을."
 
+translate korean fen_tailservice_fussyguard_19589819:
+
+    "옷을 한 장씩 벗을 때마다, 거의 몸에서 벗겨 내는 것처럼 보이게 손을 아주 천천히 움직인다."
+
+translate korean fen_tailservice_fussyguard_6263d5ae:
+
+    "살짝 멋쩍게 웃으며, 그러는 내내 경비병과 최대한 눈을 맞추려 한다."
+
 translate korean fen_tailservice_fussyguard_08efa283:
 
     "개과 녀석들은 원래 놀림받는 걸 얼마나 즐기는지 숨길 줄 모르는데, 눈앞의 이 남자도 예외는 아니었다."
+
+translate korean fen_tailservice_fussyguard_f97a5b31:
+
+    "경비병의 턱이 툭 떨어지고, 주둥이 밖으로 혀가 굴러 나온다. 그는 헐떡이며 제복 위로 자기 몸을 더듬고, 눈으로 당신을 집어삼킨다."
+
+translate korean fen_tailservice_fussyguard_89af3720:
+
+    "숨이 가빠지는 걸 보면 그가 당신의 어느 부분을 제일 탐내는지 정확히 알 수 있다."
+
+translate korean fen_tailservice_fussyguard_67c83bff:
+
+    "셔츠를 벗으며 조금씩 천천히 드러낸 복근에서."
+
+translate korean fen_tailservice_fussyguard_5ad6e69f:
+
+    "바지를 내리며 손가락으로 쓸어내린, 허벅지와 엉덩이가 만나는 곡선에서."
+
+translate korean fen_tailservice_fussyguard_f9b7dcb2:
+
+    "딱히 대단한 걸 하는 것 같지도 않은데, 그의 반응은 진짜 프로가 받을 법한 반응이다!"
+
+translate korean fen_tailservice_fussyguard_a0254f89:
+
+    FGuard "으르르흐... 오, 그래. 바로 그거야, 강아지. 이리 와."
+
+translate korean fen_tailservice_fussyguard_34baca67:
+
+    "당신이 홀딱 벗고 그의 앞에 서자, 경비병은 옆으로 가서 허리 가방에서 깨끗한 흰 손수건을 꺼낸다."
+
+translate korean fen_tailservice_fussyguard_78436c54:
+
+    "그걸 튼튼해 보이는 나무 상자 위에 깔고, 와서 앉으라고 손짓한다."
+
+translate korean fen_tailservice_fussyguard_f712276e:
+
+    "앉아 보니, 무엇보다 먼지와 때가 묻지 않게 하려는 조치였던 모양이다."
+
+translate korean fen_tailservice_fussyguard_f33beee8:
+
+    "천 자체는 딱딱한 나무로부터 엉덩이를 거의 받쳐 주지 못한다."
+
+translate korean fen_tailservice_fussyguard_88a893cf:
+
+    "하지만 그걸 신경 쓸 틈도 없이, 더 흥미로운 딱딱한 '나무'가 시선을 사로잡는다..."
+
+translate korean fen_tailservice_fussyguard_2ada75b2:
+
+    "경비병이 튜닉 앞자락을 입에 꽉 문 채 다가온다. 속옷은 자지가 튀어나올 만큼만 내려져 있다."
+
+translate korean fen_tailservice_fussyguard_98a5c2f3:
+
+    "그가 당신 다리를 활짝 벌려 골목 벽돌담에 등을 기대게 하고, 그것을 드러난 구멍 높이에 맞춘다."
+
+translate korean fen_tailservice_fussyguard_2c4c7360:
+
+    FGuard "헤헤... 날 위해 잘 준비해 놨네? 이렇게 훌륭한 서비스면 좀 더 얹어 줘야겠는걸."
+
+translate korean fen_tailservice_fussyguard_c96d129c:
+
+    "칭찬에 고맙다고 하려는데, 참을 수 없이 터져 나오는 헐떡임에 말이 막힌다."
+
+translate korean fen_tailservice_fussyguard_51acdd14:
+
+    "그가 아무 예고 없이 그대로 미끄러져 들어와 박아 대기 시작한다."
+
+translate korean fen_tailservice_fussyguard_2703bfa9:
+
+    "처음엔 조금 처량하게 낑낑거린다."
+
+translate korean fen_tailservice_fussyguard_686bca2e:
+
+    "실제로 아파서라기보다는, 처음 만난 상대에 대해 쌓여 있던 긴장을 풀어내는 쪽에 가깝다."
+
+translate korean fen_tailservice_fussyguard_593d4ba2:
+
+    "그런데 그가 당신을 위해 속도를 조금 늦추자, 그가 만들어 내는 쾌감의 물결이 놀랄 만큼 빠르게 머릿속을 채우기 시작한다."
+
+translate korean fen_tailservice_fussyguard_ed51eee4:
+
+    FGuard "미안해요, 저—읍! 오늘 이게 정말 필요했나 봐요."
+
+translate korean fen_tailservice_fussyguard_63467db7:
+
+    FGuard "으, 으! 오, 좋아아... 너도 좋지, 강아지?"
+
+translate korean fen_tailservice_fussyguard_55a87db4:
+
+    FGuard "내가 이 마을 질서 지키려고 얼마나 열심히 일하는지 알아?"
+
+translate korean fen_tailservice_fussyguard_f386fee6:
+
+    FGuard fussy hot2 "일 하나 제대로 하는 데 내가 얼마나 신경 쓰는지 느껴지지?"
+
+translate korean fen_tailservice_fussyguard_d035fe9e:
+
+    FGuard fussy hot "으르흐... 내가 너 박는 거 얼마나 잘하는지 말해 줘..."
+
+translate korean fen_tailservice_fussyguard_c6f5331d:
+
+    "그의 움직임이 왜 이렇게 황홀하게 느껴지는지 알아채는 데 시간이 좀 걸린다."
+
+translate korean fen_tailservice_fussyguard_da5e2e21:
+
+    "거의 한 번 한 번이 자신 있고 빈틈없이 정확하게 당신의 그곳을 찌르고 있어서다."
+
+translate korean fen_tailservice_fussyguard_9cd08b73:
+
+    "자기가 하는 일에 이렇게 정성을 쏟는 사람과 몸을 섞는다는 게 짜릿할 뿐 아니라 묘하게 안심도 된다."
+
+translate korean fen_tailservice_fussyguard_40957567:
+
+    Fen "네! 아, 씨발, 좋아...!"
+
+translate korean fen_tailservice_fussyguard_980e6281:
+
+    Fen "하아아, 정말 잘하고 있어요! 착한 녀석이에요!"
+
+translate korean fen_tailservice_fussyguard_2244a7bd:
+
+    Fen "착한, 착한, 착한, 착한 녀석! 아앗!"
+
+translate korean fen_tailservice_fussyguard_5b8c484b:
+
+    Fen "그리고 저도... 저도 당신한테 그런 녀석이 되고 싶어요...!"
+
+translate korean fen_tailservice_fussyguard_b847b3a7:
+
+    "경비병의 능숙하면서도 탐욕스러운 몸놀림에 이렇게 구석으로 몰리자, 본능이 고개를 들며 그와 함께 그 순간에 빠져든다."
+
+translate korean fen_tailservice_fussyguard_d120490d:
+
+    "망설임 없이, 지금까지 그의 앞에서 자유롭게 까딱이던 자기 자지를 움켜쥐고 그의 리듬에 맞춰 열심히 흔든다."
+
+translate korean fen_tailservice_fussyguard_67c83595:
+
+    "당신이 받아들이는 모습을 보이자 보답이라도 하듯, 그가 더 가까이 몸을 숙여 귓가에 격려의 말을 속삭인다."
+
+translate korean fen_tailservice_fussyguard_e6ec4d1b:
+
+    "뜨겁고 축축한 숨결에 인정받는 기분과 안도감이 뒤섞여, 당신을 한계 너머로 밀어 버린다."
+
+translate korean fen_tailservice_fussyguard_e700311b:
+
+    "만지기 시작한 지 얼마 되지도 않아, 그가 아직 조용히 칭찬을 속삭이는 중에 자지에서 정액이 터져 나온다."
+
+translate korean fen_tailservice_fussyguard_0bea2c7b:
+
+    "경비병은 무슨 일이 일어났는지 알아채는 데 잠깐 걸린 듯, 확인하려고 몸을 일으킨다."
+
+translate korean fen_tailservice_fussyguard_218c250c:
+
+    "눈을 떠 보니, 엄청난 양이 배 위에 온통 떨어져 있다."
+
+translate korean fen_tailservice_fussyguard_5ef7f9f7:
+
+    "일부는 젖꼭지 아래 가슴께까지 튀어 있다."
+
+translate korean fen_tailservice_fussyguard_00ea457b:
+
+    "그만큼 대단한 양이었으니, 지금 꼴이 꽤 엉망이겠다..."
+
+translate korean fen_tailservice_fussyguard_9fd1e8e4:
+
+    FGuard "하하! 아이고, 불쌍한 녀석."
+
+translate korean fen_tailservice_fussyguard_422a7bdb:
+
+    FGuard "그거 다 나 주려던 거였어? 뭐, 마음이 중요한 거니까 그래도 고맙다."
+
+translate korean fen_tailservice_fussyguard_7ec2e7f5:
+
+    FGuard "그럼, 자. 하나도 낭비 안 되게 해 줄게."
+
+translate korean fen_tailservice_fussyguard_565ccccb:
+
+    "그렇게 말하며 그가 당신 안에서 빠져나와 상체 위로 올라타고, 지렛대 삼아 목 아래에 손을 얹는다."
+
+translate korean fen_tailservice_fussyguard_5c7230b1:
+
+    FGuard fussy hot3 "헉, 헉. 거의 다 왔어... 으읏... 으으으읏!"
+
+translate korean fen_tailservice_fussyguard_a3132f02:
+
+    "경비병의 정액이 따뜻한 소나기처럼 쏟아져, 떨어진 자리마다 당신 것과 섞인다."
+
+translate korean fen_tailservice_fussyguard_a23b5c1f:
+
+    "그의 것은 당신 것보다 가슴 위쪽까지 닿았고, 이제 둘의 것이 합쳐져 배 옆으로 줄줄 흘러내릴 만큼 많다."
+
+translate korean fen_tailservice_fussyguard_d5898779:
+
+    "그러고는 몇 초간 여운을 즐기던 경비병이 당신 위로 몸을 더 숙이더니, 좀 이상한 행동을 한다."
+
+translate korean fen_tailservice_fussyguard_d6d5fdb2:
+
+    "아무리 먹어도 질리지 않는 음식을 싹 비우듯, 빠르게 핥고 빨아 당신 털에 묻은 정액을 깨끗이 먹어 치운다."
+
+translate korean fen_tailservice_fussyguard_8566e9d4:
+
+    Fen "헤헤헤! 야, 그만해요! 간지러워요."
+
+translate korean fen_tailservice_fussyguard_bd520263:
+
+    FGuard "음. 미안, 그건 안 되지, 꼬마야."
+
+translate korean fen_tailservice_fussyguard_cc14fc8d:
+
+    FGuard "이렇게 더러운 꼴로 보낼 순 없잖아, 안 그래?"
+
+translate korean fen_tailservice_fussyguard_31be55b4:
+
+    FGuard "다음 손님 맞을 준비 되게 깨끗이 해 주는 제일 빠른 방법이야."
+
+translate korean fen_tailservice_fussyguard_c879e564:
+
+    FGuard "장담하는데, 너처럼 훌륭한 일꾼을 돕는 건 내 기쁨이야."
+
+translate korean fen_tailservice_fussyguard_5afc427d:
+
+    "딱히 선택권을 주는 것도 아니지만, 볼일을 마무리하기 전에 경비병이 혀로 목욕시켜 주는 호의를 받아들인다."
+
+translate korean fen_tailservice_fussyguard_6954ef28:
+
+    "그 뒤 그는 당신이 다시 옷을 입을 때까지 기다렸다가 서비스 값을 건넨다."
+
+translate korean fen_tailservice_fussyguard_12f489e6:
+
+    "이 거리에서 본 최고 중 하나로 클 잠재력이 있다는 칭찬까지 덤으로 받는다!"
+
+translate korean fen_tailservice_fussyguard_1eb39878:
+
+    "와! 박을 생각이었든 아니든, 손님들이 다 이렇게 친절하면 좋을 텐데..."
+
+translate korean fen_tailservice_fussyguard_11d4b816:
+
+    "서비스 값으로 15코인을 받았다."
+
+translate korean fen_tailservice_carefreeguard_b6beb0c3:
+
+    "그런데 그러는 중에, 경비병이 들고 있는 게 뭔가 이상하다는 게 머리에 들어와 곁눈질로 다시 확인한다."
+
+translate korean fen_tailservice_carefreeguard_51c29319:
+
+    "저거... 빵이 가득 든 바구니를 들고 있는 건가?"
+
+translate korean fen_tailservice_carefreeguard_95e3fbed:
+
+    "그런데 그냥 거기 서서, 하나를 꺼내 베어 물고 있다..."
+
+translate korean fen_tailservice_carefreeguard_6f4a354e:
+
+    "떠나지도, 뭐라 말하지도 않고... 당신은 거기서 그 야한 자세로 굳은 채 그에게 몸을 내밀고 있는데..."
+
+translate korean fen_tailservice_carefreeguard_f3daccad:
+
+    "그는 그냥... 계속 먹고, 또 하나를 꺼낸다..."
+
+translate korean fen_tailservice_carefreeguard_3e0d14c5:
+
+    Fen "어어, 저기요?"
+
+translate korean fen_tailservice_carefreeguard_79ff691a:
+
+    CGuard "안녕."
+
+translate korean fen_tailservice_carefreeguard_00e312ee:
+
+    "빵에서 속을 쪽쪽 빨아 먹는 소리 사이로 들은 대답은 그게 전부다."
+
+translate korean fen_tailservice_carefreeguard_932a4108:
+
+    "손가락을 깨끗이 핥고 나서, 그가 하나를 더 꺼내 당신에게 내민다."
+
+translate korean fen_tailservice_carefreeguard_0a3f0dcf:
+
+    "이게 무슨 의미인지 여전히 모르겠지만, 다가가서 받는다."
+
+translate korean fen_tailservice_carefreeguard_2c63cfcb:
+
+    "달걀물을 발라 구운 폭신한 빵을 한 입 베어 물자 진한 크림이 입안에서 터진다."
+
+translate korean fen_tailservice_carefreeguard_af8271e0:
+
+    "반죽은 달콤하고 가볍고, 속은 살짝 새콤하면서 진해서 기막힌 조합이다."
+
+translate korean fen_tailservice_carefreeguard_48d9ed3f:
+
+    Fen "와, 진짜 맛있어요!"
+
+translate korean fen_tailservice_carefreeguard_a711be9a:
+
+    CGuard "그렇지? 리버 가에 있는 작은 빵집에서 사는데, 매일 아침 갓 구워 내거든."
+
+translate korean fen_tailservice_carefreeguard_671516c6:
+
+    CGuard "출근 전에 줄 서서 살 가치가 충분하다니까!"
+
+translate korean fen_tailservice_carefreeguard_8ac8f661:
+
+    "근처에 버려진 술통 하나에 걸터앉아, 남은 간식을 음미하며 흘러가는 시간을 즐긴다."
+
+translate korean fen_tailservice_carefreeguard_76dea260:
+
+    "기분이 좋다. 그는 말이 많지 않지만, 그가 곁에 있으면 뭔가 아주 편안해진다."
+
+translate korean fen_tailservice_carefreeguard_48feb88e:
+
+    "그 평온함에 여기 왜 왔는지도 잊을 뻔하다가, 그가 무슨 볼일인지 아직 말하지 않았다는 걸 깨닫는다."
+
+translate korean fen_tailservice_carefreeguard_855c0058:
+
+    Fen "저기, 근데 무슨—앗!"
+
+translate korean fen_tailservice_carefreeguard_fc69f6f2:
+
+    "돌아보니 그가 아무렇지 않게 튜닉 앞자락을 젖힌 채 서서, 완전히 선 자지를 속옷에서 꺼내고 있어서 깜짝 놀란다."
+
+translate korean fen_tailservice_carefreeguard_0b6d6a4e:
+
+    "당신 반응을 보고도 전혀 멈칫하지 않는다."
+
+translate korean fen_tailservice_carefreeguard_f69ab190:
+
+    "대신 빵을 하나 더 꺼내 기둥 윗면을 따라 크림을 한 줄로 짜기 시작한다."
+
+translate korean fen_tailservice_carefreeguard_ee785781:
+
+    "속을 꽉 채운 소시지처럼 두껍고 포피에 완전히 덮여 있는데, 몇 주는 손도 안 댄 것처럼 싱싱하고 반들반들하다."
+
+translate korean fen_tailservice_carefreeguard_688618a2:
+
+    CGuard "후... 솔직히 오늘 여기서 널 만나서 정말 다행이야."
+
+translate korean fen_tailservice_carefreeguard_c71ad682:
+
+    CGuard "요즘 공들일 만한 사람을 별로 못 봤거든. 그리고 혼자서는 못 하겠더라고."
+
+translate korean fen_tailservice_carefreeguard_6f2c1401:
+
+    Fen "아, 아. 그럼 결국 그것 때문에 오신 거군요."
+
+translate korean fen_tailservice_carefreeguard_ef90b9d0:
+
+    CGuard "그래, 친구. 너 진짜 엄청 귀엽거든. 그래서 내 특별 간식 꺼내는 거야. 헤헤..."
+
+translate korean fen_tailservice_carefreeguard_ea172908:
+
+    "그가 무심하게 기둥 아랫면을 한 번 쓸자, 몸을 부르르 떨며 끝에서 쿠퍼액이 한 방울 맺힌다."
+
+translate korean fen_tailservice_carefreeguard_872b9a9a:
+
+    CGuard "아, 젠장. 너무 오래 참았어. 불알이 꽉 찬 것 같아."
+
+translate korean fen_tailservice_carefreeguard_ff8823e0:
+
+    CGuard "자, 친구. 간식 맛있었지? 한 번 더 먹으러 오는 거 어때?"
+
+translate korean fen_tailservice_carefreeguard_c6273f15:
+
+    "그 초대에 침을 꿀꺽 삼킨다. 솔직히 이런 일을 이런 식으로 하는 사람은 좀 드물다."
+
+translate korean fen_tailservice_carefreeguard_e88baf6b:
+
+    "그래도 이것저것 너무 물어서 시간 끄는 비전문가처럼 보이고 싶진 않다."
+
+translate korean fen_tailservice_carefreeguard_d079ef0b:
+
+    "게다가 이렇게나... 너그러운 새 친구를 사귄 마당에는 더더욱."
+
+translate korean fen_tailservice_carefreeguard_e0194444:
+
+    "무릎을 꿇고 그의 아담한 간식 쪽으로 다가간다."
+
+translate korean fen_tailservice_carefreeguard_b64dcc12:
+
+    "입술로 감싸자 그가 헐떡이며 몸을 떠는 걸 보니 훨씬 자신감이 생긴다."
+
+translate korean fen_tailservice_carefreeguard_69933d6b:
+
+    "그의 몸이 대놓고 자기를 집어삼켜 달라고 애원하고 있다."
+
+translate korean fen_tailservice_carefreeguard_90c4832d:
+
+    "끝부분부터 공략하려는데, 경비병이 허리를 튕기는 바람에 전부가 한꺼번에 목구멍으로 밀려 들어온다."
+
+translate korean fen_tailservice_carefreeguard_173ebb11:
+
+    "헛구역질하며 반사적으로 빼내는 사이, 커스터드를 몽땅 빨아 먹어 버린다."
+
+translate korean fen_tailservice_carefreeguard_62abaa05:
+
+    CGuard "앗. 아하하! 너무 신나면 이렇게 되지."
+
+translate korean fen_tailservice_carefreeguard_2e6c1e2e:
+
+    CGuard "괜찮아? 자. 내가 해결해 줄게."
+
+translate korean fen_tailservice_carefreeguard_6b9af14d:
+
+    "그가 빵을 하나 더 꺼내 크림을 한 번 더 짠다."
+
+translate korean fen_tailservice_carefreeguard_fe9fc7eb:
+
+    "이번엔 망설이지 않기로 마음먹는다."
+
+translate korean fen_tailservice_carefreeguard_faf47dd6:
+
+    "자지 뿌리를 쥐고 훑으며, 들어가는 데까지 열심히 집어삼킨다."
+
+translate korean fen_tailservice_carefreeguard_5ec0066d:
+
+    "크림의 우유 같은 달콤함과 늑대 사내의 은은하게 짭짤한 쿠퍼액이 혀 위에서 섞여, 이국적이고 중독적인 맛을 낸다."
+
+translate korean fen_tailservice_carefreeguard_aedaa81a:
+
+    CGuard "아아, 그래! 그래, 바로 그거야. 내 진한 거 쭉 빨아 먹어!"
+
+translate korean fen_tailservice_carefreeguard_c00b3a91:
+
+    CGuard "오오, 그래, 이 자지 맛이 좋지? 자..."
+
+translate korean fen_tailservice_carefreeguard_dc5989bb:
+
+    "그가 당신 손을 잡아 자기 복근에 대고 만져 보게 한다."
+
+translate korean fen_tailservice_carefreeguard_a1226cc1:
+
+    "돌처럼 단단하고 완벽하게 갈라져 있다."
+
+translate korean fen_tailservice_carefreeguard_a5f433d0:
+
+    CGuard "매일 단 걸 먹는데 어떻게 이렇게 몸매를 유지하나 궁금하지?"
+
+translate korean fen_tailservice_carefreeguard_0e94aa02:
+
+    CGuard "다 대장님이랑 우리 무리한테서 받는 동기 덕분이야."
+
+translate korean fen_tailservice_carefreeguard_264970ab:
+
+    CGuard "계속 근무도 하고 먹고 싶은 것도 즐기려면 다른 녀석들보다 두 배는 열심히 훈련해야 하거든."
+
+translate korean fen_tailservice_carefreeguard_93d78c22:
+
+    CGuard "그래도 전혀 상관없어. 난 줄 사랑이 그만큼 많은 남자고, 그걸 보여 줄 이 몸도 있으니까."
+
+translate korean fen_tailservice_carefreeguard_55b02863:
+
+    "그가 두 팔에 힘을 주자, 이두근이 산봉우리처럼 두 개의 봉긋한 정점을 만든다."
+
+translate korean fen_tailservice_carefreeguard_e4a60d44:
+
+    CGuard "그리고 이런 남자가 네 귀여운 강아지 목구멍에 씨 뿌려 주길 원하지, 그치?"
+
+translate korean fen_tailservice_carefreeguard_dc87b379:
+
+    "원한다. 그리고 지금 미친 듯이 빨아 대는 속도가 그에게 그대로 말해 준다."
+
+translate korean fen_tailservice_carefreeguard_8a96d0bd:
+
+    "지금까지 받은 짭짤한 방울만으로는 부족하다."
+
+translate korean fen_tailservice_carefreeguard_de984375:
+
+    "커스터드를 너무 많이 삼키는 바람에 목 안쪽에 들쩍지근한 덩어리가 남아 있어서, 그걸 씻어 내릴 뭔가가 간절하다."
+
+translate korean fen_tailservice_carefreeguard_67bafe1a:
+
+    "그가 이렇게나 많은 걸 내주는데도, 이러는 건 순전히 욕심이라는 걸 안다."
+
+translate korean fen_tailservice_carefreeguard_dbff28eb:
+
+    "굶주린 짐승이 된 기분인데, 그게 너무 좋다."
+
+translate korean fen_tailservice_carefreeguard_3e10def4:
+
+    CGuard "하아! 거의..."
+
+translate korean fen_tailservice_carefreeguard_d73f9341:
+
+    CGuard "거의 다 왔어, 친구."
+
+translate korean fen_tailservice_carefreeguard_d5741ab2:
+
+    CGuard "부, 불알이—읏!—조여 와."
+
+translate korean fen_tailservice_carefreeguard_7c9c5537:
+
+    CGuard "그래! 오, 씨발 좋아...!"
+
+translate korean fen_tailservice_carefreeguard_892da15a:
+
+    CGuard "오오오오—!" with vpunch
+
+translate korean fen_tailservice_carefreeguard_a95c140a:
+
+    "에일 한 잔을 들이켜듯 정액이 입안으로 쏟아진다."
+
+translate korean fen_tailservice_carefreeguard_4c5f2d7a:
+
+    "그 뒤로도 그가 너무 많이 싸서 볼이 가득 차고 턱으로 흘러내리기 시작하자, 잠깐 어떻게 해야 할지 모르겠다."
+
+translate korean fen_tailservice_carefreeguard_fc8ab9a7:
+
+    "그러다 작은 용기를 내어, 꼭지가 마를 때까지 삼킬 수 있는 걸 전부 꿀꺽 삼킨다."
+
+translate korean fen_tailservice_carefreeguard_3ba0b875:
+
+    "경비병이 숨이 차서 고개를 젖히고 하늘을 올려다본다."
+
+translate korean fen_tailservice_carefreeguard_3245f2ec:
+
+    "배 속에 묘하지만 따뜻한 포만감이 차오른다."
+
+translate korean fen_tailservice_carefreeguard_7c19e369:
+
+    CGuard "하아... 하아... 휴! 아, 신이시여, 이게 필요했어."
+
+translate korean fen_tailservice_carefreeguard_e3459d99:
+
+    CGuard "고마워, 친구. 저기, 값은 외상 달아 둬도 괜찮지?"
+
+translate korean fen_tailservice_carefreeguard_2b6ba0ea:
+
+    CGuard "오늘 아침에 빵집에서 그렇게 썼더니 이거 낼 돈이 있나 모르겠다."
+
+translate korean fen_tailservice_carefreeguard_e9a6dd5c:
+
+    Fen "뭐, 뭐라고요!?"
+
+translate korean fen_tailservice_carefreeguard_299f261c:
+
+    CGuard fussy hot2 "하하! 아냐, 농담이야! 자, 받아. 한 푼도 안 아까워."
+
+translate korean fen_tailservice_carefreeguard_4ee5cea6:
+
+    CGuard "네가 여기 자주 나올 거면, 다른 녀석들한테 꼭 네 얘기 해 줄게."
+
+translate korean fen_tailservice_carefreeguard_4f6be752:
+
+    "그렇게 경비병은 빈 빵 바구니를 구겨 바닥에 버리고 골목을 나가 근무지로 돌아간다."
+
+translate korean fen_tailservice_carefreeguard_e55eb62b:
+
+    "서비스 값으로 16코인을 받았다."
+
+translate korean fen_tailservice_energeticguard_9bd38201:
+
+    "이 경비병은 당신을 보더니 뜻밖의 환호성을 지른다."
+
+translate korean fen_tailservice_energeticguard_a03b5e50:
+
+    "어린 강아지 소리를 흉내 내는 것처럼 높은 목소리다."
+
+translate korean fen_tailservice_energeticguard_0041750d:
+
+    EGuard "어머나! 새 얼굴이다! 안녀어엉! 반가워."
+
+translate korean fen_tailservice_energeticguard_ee473c6b:
+
+    "돌아보니 그가 꼬리를 흔들며 당신 쪽으로 달려오고 있다."
+
+translate korean fen_tailservice_energeticguard_5aacc9ee:
+
+    Fen "아, 어... 안녕하세요."
+
+translate korean fen_tailservice_energeticguard_f2277b93:
+
+    EGuard "여기서 만나서 너무 반가워! 이 동네에 예쁜 새 얼굴 보는 거 너무 좋다."
+
+translate korean fen_tailservice_energeticguard_2c5d6e37:
+
+    EGuard "아직 아니라면, 이 근방에서 대박 날 거라는 게 벌써 보여."
+
+translate korean fen_tailservice_energeticguard_c41a02d3:
+
+    EGuard "그 소년 같은 잘생긴 얼굴에 근육 빵빵한 몸까지, 이 동네 어떤 남자한테도 없는 거야."
+
+translate korean fen_tailservice_energeticguard_5486c81f:
+
+    EGuard "내가 잘 알지. 순찰 돌면서 몇 번 와 봤거든. 아하하하!"
+
+translate korean fen_tailservice_energeticguard_589eb8ff:
+
+    Fen 2 smile "아, 헤... 음, 고마워요?"
+
+translate korean fen_tailservice_energeticguard_4db2069a:
+
+    EGuard "아, 난 레븐이야. 사실 레벤디그를 줄인 건데, 안 줄이면 진짜 하나도 안 귀엽잖아."
+
+translate korean fen_tailservice_energeticguard_8ae7a54e:
+
+    EGuard "그래서 말인데, 너 하는 방식 정해 놨어? 기본으로 하는 스타일 같은 거?"
+
+translate korean fen_tailservice_energeticguard_62172e7d:
+
+    EGuard "내가 듣기론 길에서 일하는 애들 상당수가 그런 게 있대."
+
+translate korean fen_tailservice_energeticguard_3acc50fc:
+
+    EGuard "그 밖의 건 다 '특별 서비스'라서 추가 요금이 붙는 경우가 많고."
+
+translate korean fen_tailservice_energeticguard_75364adb:
+
+    EGuard energetic normal "내가 보기엔 그건 쪼오끔 욕심이지. 아니, 너도 그렇다고 뭐라 하는 건 아니고."
+
+translate korean fen_tailservice_energeticguard_ecdf79ab:
+
+    EGuard "근데, 그런 게 아니라면, 완전 좋지!"
+
+translate korean fen_tailservice_energeticguard_e483b948:
+
+    EGuard "내가 좋아하는 기술 몇 개 보여 주면서 자리 잡게 도와줄 수 있어. 마침 인기 많은 것들이기도 하고. 아하하!"
+
+translate korean fen_tailservice_energeticguard_ba2811b8:
+
+    "끝없는 수다가 슬슬 귀에 거슬린다."
+
+translate korean fen_tailservice_energeticguard_35cac781:
+
+    Fen 2 stern "그, 그래서, 지금 원하시는 방식이 있으세요, 아니면—"
+
+translate korean fen_tailservice_energeticguard_e45252b4:
+
+    EGuard energetic normal "흠... 흐으음... 솔직히 그건 네가 정하게 두는 게 제일 좋을 것 같아."
+
+translate korean fen_tailservice_energeticguard_c4a1875a:
+
+    EGuard "어쨌든 내가 네 고유한 접근 방식에 너무 영향 주면 안 되잖아, 그치."
+
+translate korean fen_tailservice_energeticguard_7fac3760:
+
+    EGuard energetic grin "확실히 말해 두는데, 아무 놈이나 던지는 훈수 다 듣는 녀석들은 결국 타고난 잠재력을 스스로 깎아 먹더라."
+
+translate korean fen_tailservice_energeticguard_ec0a2fcf:
+
+    EGuard "너한텐 그런 일 없었으면 좋겠잖아, 그치?"
+
+translate korean fen_tailservice_energeticguard_6d865cfd:
+
+    Fen "......."
+
+translate korean fen_tailservice_energeticguard_db784cdd:
+
+    EGuard "막, 사랑 줄 게 산더미였던 끝내주게 잘생긴 녀석들이 너무 일찍 자기 커리어를 말아먹는 걸 너~무 많이 봤거든."
+
+translate korean fen_tailservice_energeticguard_c6407d7e:
+
+    EGuard "다 그 한심한 짓을 하기로 해서—"
+
+translate korean fen_tailservice_energeticguard_db675305:
+
+    Fen 2 angry "...으르르르르르흐!" with hpunch
+
+translate korean fen_tailservice_energeticguard_a200d56c:
+
+    "그가 말을 끝낼 때까지 더는 기다릴 수 없어서 덮쳐 버린다."
+
+translate korean fen_tailservice_energeticguard_4179d2f0:
+
+    "그가 놀라 당신과 함께 차갑고 딱딱한 바닥에 쓰러지고, 당신은 제복 자락을 젖히고 그의 사타구니에 주둥이를 굶주린 듯 파묻는다."
+
+translate korean fen_tailservice_energeticguard_a6701937:
+
+    "귀두 아랫면을 열심히 간질이자 그의 자지가 금세 벌떡 선다."
+
+translate korean fen_tailservice_energeticguard_e6f677ad:
+
+    EGuard "헉, 헉... 읍, 으읍!"
+
+translate korean fen_tailservice_energeticguard_95b1bf45:
+
+    "갑자기 그에게서 들리는 거라곤 순수한 쾌감에 낑낑대는 소리뿐이다."
+
+translate korean fen_tailservice_energeticguard_cfcf6b23:
+
+    Fen "왜 그러세요? 입은 이럴 때 쓰는 게 제일이잖아요?"
+
+translate korean fen_tailservice_energeticguard_a01c0936:
+
+    EGuard "오오오-좋아아!!! 으르흐! 음, 네 혀가 내 자지 위에서 축축하고 질척해!"
+
+translate korean fen_tailservice_energeticguard_26a082e1:
+
+    EGuard energetic hot2 "그리고 그 엉덩이... 씨발, 여기서 그 큰 게 출렁이는 곡선 보니까 너무 좋다."
+
+translate korean fen_tailservice_energeticguard_e5cdb9e6:
+
+    EGuard "으흐, 그렇게 멋진 몸 유지하려면 엄청 노력하겠지, 응?"
+
+translate korean fen_tailservice_energeticguard_fa6978d0:
+
+    "그렇게 떠들 숨이 아직 남아 있는 걸 보고 저도 모르게 눈을 굴린다."
+
+translate korean fen_tailservice_energeticguard_999229ed:
+
+    "제발 그가 그걸 알아챌 만큼 당신 얼굴을 보고 있지 않기를..."
+
+translate korean fen_tailservice_energeticguard_adac8f45:
+
+    EGuard "나도 그래, 알지? 헤, 이거 봐."
+
+translate korean fen_tailservice_energeticguard_db3ed70b:
+
+    "그가 팔에 힘을 줘 보이지만, 결과가 좀 마음에 안 드는 눈치다."
+
+translate korean fen_tailservice_energeticguard_9c109d9a:
+
+    "지금 당신 밑에 깔린 자세로는 몸에 힘을 제대로 줄 수가 없나 보다."
+
+translate korean fen_tailservice_energeticguard_5e0c0819:
+
+    "그러다 갑자기 그의 표정이 환해진다. 기막힌 생각이라도 떠오른 것처럼."
+
+translate korean fen_tailservice_energeticguard_07095d5f:
+
+    "그가 일어나 달라고 하고, 당신은 의아하게 한쪽 눈썹을 올린 채 어깨를 으쓱하고 시키는 대로 한다."
+
+translate korean fen_tailservice_energeticguard_eb5c0d9d:
+
+    "경비병은 당신을 차가운 골목 벽에 등을 대고 서게 하고, 드러난 당신 물건을 능숙한 손으로 쥔다."
+
+translate korean fen_tailservice_energeticguard_28858bd0:
+
+    "그 손이 너무 빨라서 살짝 움찔한다."
+
+translate korean fen_tailservice_energeticguard_eb3b701f:
+
+    EGuard "어머, 세상에! 방금 너무 귀여웠어~ 하하! 근데 무서워할 거 없어, 강아지."
+
+translate korean fen_tailservice_energeticguard_99f5154a:
+
+    EGuard "이건 우리 둘 다 눈 호강하게 될 거야..."
+
+translate korean fen_tailservice_energeticguard_0e47ec02:
+
+    "그가 거리를 좁히더니 당신 것을 쥔 손에 자기 자지도 밀어 넣고, 둘을 한꺼번에 훑기 시작한다."
+
+translate korean fen_tailservice_energeticguard_74d45df4:
+
+    "거칠고 전투로 단련된 손가락에 이렇게 감싸인 채 그의 것과 비벼지니, 정말 빡빡하게 느껴진다."
+
+translate korean fen_tailservice_energeticguard_2edca7f8:
+
+    "리듬이 제대로 잡히자 그가 다시 팔에 힘을 줘 본다."
+
+translate korean fen_tailservice_energeticguard_04a54165:
+
+    "이번엔 불끈 솟은 이두근이 아주 자랑스러운 듯, 당신이 어떻게 생각하는지 신호를 찾으며 열심히 눈을 맞춘다."
+
+translate korean fen_tailservice_energeticguard_fd831c7e:
+
+    "요염한 눈빛으로 고개를 끄덕여 주자, 그가 비어 있는 손으로 장난스럽게 쿡 찌른다. '이제 너도 해 봐'라는 뜻이다."
+
+translate korean fen_tailservice_energeticguard_cda2f0c5:
+
+    "두 손을 허리에 얹고 최고의 프런트 랫 스프레드로 맞받아치자, 그가 넋을 놓는다."
+
+translate korean fen_tailservice_energeticguard_8d3d6550:
+
+    "그가 과장되게 부채질하는 시늉을 하자 웃음이 터지려는데, 그대로 끊긴다."
+
+translate korean fen_tailservice_energeticguard_ae16277f:
+
+    "민감한 부분끼리 서로 자극하는 느낌이 이렇게 좋아질 줄 몰라 놀랍고, 그저 헐떡이며 신음할 수밖에 없다."
+
+translate korean fen_tailservice_energeticguard_f17d54d5:
+
+    EGuard "거기 제대로 느끼고 있지, 섹시한 녀석?"
+
+translate korean fen_tailservice_energeticguard_efd29650:
+
+    "그가 귓가에 그렇게 속삭이자, 당신은 눈을 감고 이를 악문 채 길게 끙 하며 고개만 끄덕인다."
+
+translate korean fen_tailservice_energeticguard_9489abd1:
+
+    "아직은 끝나지 않았으면 좋겠다."
+
+translate korean fen_tailservice_energeticguard_38b4ff97:
+
+    EGuard "어머, 왜 그래? 더 보기 싫어?"
+
+translate korean fen_tailservice_energeticguard_63f57a1b:
+
+    EGuard "나랑 내 아름다운... 자산들 때문에 너무 빨리 가 버릴까 봐 무서워? 히히!"
+
+translate korean fen_tailservice_energeticguard_9a114060:
+
+    "그가 다시 이두근에 힘을 주더니, 이번엔 당신 보라고 거기에 혀를 대고 입을 맞춘다."
+
+translate korean fen_tailservice_energeticguard_82f14f4a:
+
+    "궁금해서 한쪽 눈을 억지로 떠 보니, 그가 씩 웃으며 겨드랑이 깊숙한 곳부터 바위 같은 봉우리 꼭대기까지 혀를 끌어올렸다가 다시 내린다."
+
+translate korean fen_tailservice_energeticguard_ae109f4f:
+
+    "그러다 그도 눈을 감고 계속 그러는데, 이상하게도 어째선지 당신은 안중에도 없는 것 같다."
+
+translate korean fen_tailservice_energeticguard_a5a79160:
+
+    "마치 자기 생각에 빠져 공상하는 것 같고, 그게 무슨 내용이든 그를 더 행복하고 들뜨게 만든다."
+
+translate korean fen_tailservice_energeticguard_3ae12342:
+
+    "요란하게 입 맞추는 소리 사이로, 그가 혼잣말하는 게 들린다."
+
+translate korean fen_tailservice_energeticguard_3cd92676:
+
+    "아니면... 아직 당신한테 하는 말인가?"
+
+translate korean fen_tailservice_energeticguard_25c071f6:
+
+    EGuard "읍! 으음... 그래, 크다."
+
+translate korean fen_tailservice_energeticguard_3a2a175a:
+
+    EGuard "씨발, 이렇게 커진 게 얼마 만인지 까먹었네."
+
+translate korean fen_tailservice_energeticguard_312aac27:
+
+    EGuard "음-음-음와! 헉. 더. 더 커지고 싶어!"
+
+translate korean fen_tailservice_energeticguard_5b06c2b9:
+
+    EGuard "대장님을 위해서, 으음! 그리고 다른 녀석들도. 내가 걔네를 얼마나 사랑하는지 넌 몰라!"
+
+translate korean fen_tailservice_energeticguard_8c11aa11:
+
+    EGuard "이 몸 전체가 걔네를 위한 신전이고, 난 여기를 사랑으로 더 가득 채우고 싶어!"
+
+translate korean fen_tailservice_energeticguard_33591e5c:
+
+    EGuard "아! 아, 대장님! 나, 나—아아아아... 아, 씨발! 아, 씨발, 나 싼다—"
+
+translate korean fen_tailservice_energeticguard_ae34548c:
+
+    "그의 정액이 간헐천처럼 터져 진한 크림 방울을 당신과 그의 몸 위로 흩뿌린다."
+
+translate korean fen_tailservice_energeticguard_f610a84c:
+
+    "절정 후 정신을 추스르는 데 잠깐 걸리지만, 놀랍게도 그의 손은 여전히 똑같은 속도와 세기로 움직이고 있다."
+
+translate korean fen_tailservice_energeticguard_f06ed88f:
+
+    "기둥을 타고 흘러내린 잔여물이 자연스럽게 당신 것에도 묻어, 비벼 대는 두 자지와 그의 손 사이가 아주 미끈해진다."
+
+translate korean fen_tailservice_energeticguard_3f8c5e72:
+
+    Fen "자, 잠깐! 아, 안 돼. 너, 너무... 좋아."
+
+translate korean fen_tailservice_energeticguard_f9652ec1:
+
+    Fen "못—하!—못 멈추—오오! 아아아아아아아악! 아!"
+
+translate korean fen_tailservice_energeticguard_3d56d102:
+
+    "오래 버티려고 애써 봤지만, 강렬한 자극에 결국 한계를 넘어 버린다."
+
+translate korean fen_tailservice_energeticguard_aa1b7f51:
+
+    "그와 똑같이 터져 나와, 둘 사이 사방으로 굵게 뿜어지다가 질척하게 흘러내린다."
+
+translate korean fen_tailservice_energeticguard_7e01fdf9:
+
+    "여운 속에서, 그가 당신을 꽤 녹초로 만들어 놨다는 걸 깨닫는다."
+
+translate korean fen_tailservice_energeticguard_0c13744b:
+
+    "털에 사향 냄새와 땀이 잔뜩 남아서, 저녁 내내 목욕탕에서 다 씻어 내야 할 판이다."
+
+translate korean fen_tailservice_energeticguard_837a62cc:
+
+    EGuard "우! 와, 좋았다."
+
+translate korean fen_tailservice_energeticguard_744c6ff8:
+
+    EGuard "10점 만점에 6.8점은 확실해. 좋~아, 자, 여기."
+
+translate korean fen_tailservice_energeticguard_fd3f02ab:
+
+    "그가 벗어 던진 옷 더미에서 동전이 가득 든 주머니를 꺼내 던져 주고는 옷을 다시 챙겨 입는다."
+
+translate korean fen_tailservice_energeticguard_e96758e9:
+
+    Fen "어떻게... 어떻게 땀 한 방울 안 흘려요!?"
+
+translate korean fen_tailservice_energeticguard_0357e6f6:
+
+    EGuard "응? 아! 하하하! 자기야, 제발."
+
+translate korean fen_tailservice_energeticguard_b7f47d36:
+
+    EGuard "방금 그 정도 운동으로 내가 티 날 만큼 후끈 달아오를 것 같아?"
+
+translate korean fen_tailservice_energeticguard_362bc50b:
+
+    EGuard energetic tongue "대장님이 시키는 월례 훈련에 한번 초대해야겠다. 그럼 감이 좀 올 텐데."
+
+translate korean fen_tailservice_energeticguard_af912ddd:
+
+    EGuard "아 참, 하는 동안 내가 좀... 뭐, 이상하게 들리는 말 했으면 미안."
+
+translate korean fen_tailservice_energeticguard_133b048e:
+
+    EGuard "신나면 머리가 여기저기로 막 튀는 버릇이 있어서."
+
+translate korean fen_tailservice_energeticguard_d0ec088d:
+
+    EGuard energetic grin "아무튼, 덩치, 끝내주는 시간 고마워! 너 진짜 잘할 거야!"
+
+translate korean fen_tailservice_energeticguard_b1bd7a6c:
+
+    "너무 지쳐서 끼어들어 칭찬을 돌려줄 기운도 없어, 그가 두서없는 생각을 마저 쏟아 내게 둔다."
+
+translate korean fen_tailservice_energeticguard_2345454c:
+
+    "그리고 얼마 안 가 마침내 그가 떠난다."
+
+translate korean fen_tailservice_energeticguard_cc174f68:
+
+    "서비스 값으로 12코인을 받았다."
+
+translate korean fen_tailservice_stoicguard_25a3a339:
+
+    SGuard "......"
+
+translate korean fen_tailservice_stoicguard_020b9abd:
+
+    "꼬리를 든 채 서 있자, 경비병의 시선이 꿰뚫듯 박히는 게 느껴진다."
+
+translate korean fen_tailservice_stoicguard_744d9a5b:
+
+    "침묵이 슬슬 불편해지는데, 경비병이 바지의 두툼한 불룩함을 문지르고 있는 게 눈에 들어온다."
+
+translate korean fen_tailservice_stoicguard_38b0d526:
+
+    Fen "저기, 꼬리 서비스 관심 있으세요? 저는..."
+
+translate korean fen_tailservice_stoicguard_4569c700:
+
+    "경비병의 강렬한 시선에 여전히 좀 긴장한 채, 뭐라고 할지 잠깐 생각한다."
+
+translate korean fen_tailservice_stoicguard_e8e2a44d:
+
+    Fen 2 smile "경비병분들이 도시를 위해 애쓰시는 데 감사를 표하는 걸 좋아해요?"
+
+translate korean fen_tailservice_stoicguard_dfe7a7c6:
+
+    "끝에 목소리가 살짝 올라가 질문처럼 돼 버린다. 얼마나 바보 같게 들렸는지 생각하니 움찔한다."
+
+translate korean fen_tailservice_stoicguard_b5d6600d:
+
+    "작은 웃음소리가 들리더니, 경비병이 투구를 고쳐 쓰고 미늘창을 벽에 기대 세운다."
+
+translate korean fen_tailservice_stoicguard_d7027f79:
+
+    SGuard "으흠..."
+
+translate korean fen_tailservice_stoicguard_05bc54bf:
+
+    "경비병이 다가오는데, 얼굴에 장난스러운 미소가 걸려 있는 게 보인다..."
+
+translate korean fen_tailservice_stoicguard_9de3399e:
+
+    "...그리고 옷 아래 훨씬 더 커진 불룩함도."
+
+translate korean fen_tailservice_stoicguard_612f1f27:
+
+    "이 경비병은 지금까지 본 다른 경비병 누구보다 물건이 훨씬 크고, 이 과묵한 남자가 뭘 원하는지 궁금해진다."
 
 translate korean fen_tailservice_stoicguard_581fd65b:
 
     "대답은 금방 온다. 그가 재빨리 당신 어깨를 붙잡고 다리를 걷어차 넘어뜨린다." with hpunch
 
+translate korean fen_tailservice_stoicguard_ad0ccf3d:
+
+    "놀라 비명을 지르지만, 경비병은 당신을 바닥으로 이끌어 네 발로 엎드리게 하고, 꼬리는 여전히 높이 들려 있다."
+
+translate korean fen_tailservice_stoicguard_d6139656:
+
+    Fen "뭐... 뭐 하시는 거예요?"
+
+translate korean fen_tailservice_stoicguard_1fd8aeea:
+
+    "경비병의 약간 거친 숨소리 말고는 아무것도 들리지 않는데..."
+
 translate korean fen_tailservice_stoicguard_51788124:
 
     "그가 당신 바지 뒤춤을 잡아 확 끌어내려 뒷구멍을 드러낸다."
+
+translate korean fen_tailservice_stoicguard_69c04a7b:
+
+    "그 거대한 자지가 꽉 채워 오기를 기다리며, 분명 갑작스러운 통증이 올 거라 각오하고 몸을 긴장시킨다..."
+
+translate korean fen_tailservice_stoicguard_e71614e1:
+
+    "...그런데 대신 엉덩이에 뭔가 따뜻한 게 닿자 살짝 앞으로 움찔한다."
+
+translate korean fen_tailservice_stoicguard_3762e0d4:
+
+    "경비병의 혀가 몇 번이고 핥아 대자, 쾌감에 신음이 절로 나온다..."
+
+translate korean fen_tailservice_stoicguard_854bc949:
+
+    "...불알까지 핥고 지나간다."
+
+translate korean fen_tailservice_stoicguard_9008f956:
+
+    "경비병의 손이 셔츠를 등 위로, 그리고 머리 위로 밀어 올리는 게 느껴진다."
+
+translate korean fen_tailservice_stoicguard_cb044a31:
+
+    "긴장이 풀리며, 경비병의 능숙한 손길 아래 쾌감에 몸을 비튼다."
 
 translate korean fen_tailservice_stoicguard_ac7e0045:
 
     "잠시 뒤 그가 멈추고, 일어서서 허리띠를 푸는 소리가 들린다."
 
+translate korean fen_tailservice_stoicguard_0e2d00e1:
+
+    "그리고 한마디."
+
+translate korean fen_tailservice_stoicguard_87aedd6d:
+
+    SGuard "가만히..."
+
+translate korean fen_tailservice_stoicguard_20755a16:
+
+    "그의 손이 허벅지를 움켜쥐고, 그가 당신 등 위로 몸을 숙인다."
+
+translate korean fen_tailservice_stoicguard_3d1534b9:
+
+    "어깨 너머로 뜨거운 숨결이 느껴진다. 뭐가 올지 알기에 힘을 빼려고 애쓴다."
+
+translate korean fen_tailservice_stoicguard_37c625ff:
+
+    "그리고 정말로 온다. 힘찬 한 번의 찌르기로, 경비병이 거대한 자지를 당신 안에 뿌리까지 박아 넣는다." with hpunch
+
+translate korean fen_tailservice_stoicguard_b48dd2be:
+
+    "통증이 밀려와 헉 숨을 들이켜자, 경비병은 당신 반응을 기다리듯 멈춘다."
+
+translate korean fen_tailservice_stoicguard_990fbc1b:
+
+    "통증은 곧 가라앉고, 깊숙이 박힌 자지에 익숙해지며 기분 좋은 충만감이 느껴진다."
+
+translate korean fen_tailservice_stoicguard_1f32d3b8:
+
+    Fen "괜찮아요, 하세요, 조금만 살살..."
+
 translate korean fen_tailservice_stoicguard_fb922a56:
 
     Fen hard hot3 "앗!" with vpunch
+
+translate korean fen_tailservice_stoicguard_99f2b87b:
+
+    "말을 끝내기도 전에 경비병이 세차게 박아 대기 시작한다."
+
+translate korean fen_tailservice_stoicguard_b65f23d5:
+
+    "한 번 찌를 때마다 충격이 온몸을 훑고, 발톱이 땅을 파고들어 돌바닥을 긁는다." with hpunch
+
+translate korean fen_tailservice_stoicguard_7a0e877f:
+
+    "고통과 황홀경이 뒤섞인 비명을 한 번 지르자, 경비병의 손이 당신 주둥이를 감싸 닫아 버린다."
+
+translate korean fen_tailservice_stoicguard_64a679d7:
+
+    SGuard "쉿..."
+
+translate korean fen_tailservice_stoicguard_a7398b76:
+
+    "당신이 고개를 끄덕이자 경비병은 손을 풀고, 다시 허리를 잡은 채 속도를 올린다." with hpunch
+
+translate korean fen_tailservice_stoicguard_28cf49a6:
+
+    "온갖 감각에 머리가 핑 돌며 팔에 힘이 풀리고, 머리와 상체가 바닥으로 무너진다. 하체만 경비병이 붙잡고 있어서 들려 있다." with hpunch
+
+translate korean fen_tailservice_stoicguard_ee1f26ee:
+
+    "몇 분이 지나 몸이 긴장하며 절정이 차오르는데, 경비병이 손을 아래로 뻗어 당신 자지 뿌리를 감싸 쥔다." with hpunch
+
+translate korean fen_tailservice_stoicguard_8fd5065d:
+
+    "몸이 싸려고 경련하지만, 그 손아귀가 막아 버린다." with hpunch
+
+translate korean fen_tailservice_stoicguard_3f4f3f10:
+
+    "경비병이 정확히 뭘 해서 절정을 막는지도 모르겠지만, 답답하면서도 동시에 흥분된다."
+
+translate korean fen_tailservice_stoicguard_2f6475ea:
+
+    Fen "제발요, 싸고 싶어..."
 
 translate korean fen_tailservice_stoicguard_267ac104:
 
     "경비병은 당신을 무시하고, 갈망하던 절정을 거부당한 몸은 감미로운 고통 속에서 몸부림친다." with hpunch
 
+translate korean fen_tailservice_stoicguard_2fea2765:
+
+    "엉덩이를 향한 가차 없는 공격이 계속된다." with hpunch
+
+translate korean fen_tailservice_stoicguard_5bc4efee:
+
+    "경비병은 온 힘을 다해 계속 박아 대고, 한 번 한 번이 들어갈 수 있는 한 깊이 들어와 온갖 곳을 다 건드리는데도, 강철 같은 손아귀는 여전히 해방을 허락하지 않는다." with hpunch
+
+translate korean fen_tailservice_stoicguard_8614cca0:
+
+    Fen "제발... 싸게 해 줘요."
+
+translate korean fen_tailservice_stoicguard_372e2390:
+
+    "경비병이 당신 어깨에 머리를 기대고, 귓가에 깊은 헐떡임이 들려 더 미칠 것 같다."
+
+translate korean fen_tailservice_stoicguard_18375221:
+
+    "마침내 그가 입을 연다."
+
+translate korean fen_tailservice_stoicguard_fc63c9f8:
+
+    SGuard "낑낑대, 암캐야."
+
+translate korean fen_tailservice_stoicguard_0b781a10:
+
+    "그 말대로, 가차 없는 경비병이 만족하길 바라며 길 잃은 강아지처럼 낑낑댄다."
+
+translate korean fen_tailservice_stoicguard_e1217853:
+
+    "그가 원한 게 분명 그 순종적인 태도였는지, 그가 끙 하는 소리와 함께 경비병의 정액이 안을 채우는 게 느껴진다." with hpunch
+
+translate korean fen_tailservice_stoicguard_e902d2c8:
+
+    "그가 싸면서 손아귀를 풀자 당신도 곧바로 싸 버린다."
+
+translate korean fen_tailservice_stoicguard_b6c8e05c:
+
+    "몸이 떨리며 신음이 절로 나오고, 경비병은 발정 난 암캐에게 하듯 계속 당신에게 씨를 뿌린다."
+
+translate korean fen_tailservice_stoicguard_6258ad1f:
+
+    "마침내 경비병이 속도를 늦추다 멈추고, 그가 빠져나가자 안이 텅 빈 느낌이 든다."
+
+translate korean fen_tailservice_stoicguard_51a2a4ed:
+
+    "만족스럽게 한숨을 쉬며 몸을 일으키려는데..."
+
+translate korean fen_tailservice_stoicguard_62ae80bf:
+
+    "...갑자기 등 한가운데를 발로 눌러 바닥에 완전히 엎드리게 만든다."
+
+translate korean fen_tailservice_stoicguard_62755c26:
+
+    SGuard "가만있어."
+
+translate korean fen_tailservice_stoicguard_8b01f34f:
+
+    "순순히 다시 낑낑대자, 경비병이 발을 떼며 등을 누르던 힘이 사라진다."
+
 translate korean fen_tailservice_stoicguard_33263e88:
 
     "불편함에 바닥에서 살짝 몸을 꿈틀대는데, 경비병이 허리띠를 다시 채우는 소리가 들린다..."
+
+translate korean fen_tailservice_stoicguard_f77c0848:
+
+    "...그리고 머리맡에 돈주머니가 툭 떨어지는 소리."
+
+translate korean fen_tailservice_stoicguard_48891794:
+
+    "경비병이 당신 귀 뒤를 살살 긁어 주더니, 미늘창을 집어 들고 걸어가는 소리가 들린다."
+
+translate korean fen_tailservice_stoicguard_975f143c:
+
+    "그러면서 몇 마디를 남긴다."
+
+translate korean fen_tailservice_stoicguard_d48a3c5e:
+
+    SGuard "착하지. 또 올게."
+
+translate korean fen_tailservice_stoicguard_4874d8d2:
+
+    "천천히 몸을 일으켜 옷을 입으며, 인정할 수밖에 없다..."
+
+translate korean fen_tailservice_stoicguard_f1cae9b5:
+
+    "그날이 좀 기다려질지도 모르겠다."
+
+translate korean fen_tailservice_stoicguard_a2424522:
+
+    "서비스 값으로 20코인을 받았다."
 
 translate korean bathhouse_niall_end_7c7f10ba:
 
@@ -6891,6 +9291,30 @@ translate korean khaleb_bathmenu_02_9ce07f75_1:
 translate korean fen_tailservice_00_3ba378a9:
 
     "'꼬리 서비스'용 골목으로 들어간다."
+
+translate korean fen_tailservice_fussyguard_84671ad2:
+
+    "개과 녀석들은 원래 놀림받는 걸 얼마나 즐기는지 숨길 줄 모르는데, 눈앞의 이 남자도 예외는 아니었다."
+
+translate korean fen_tailservice_stoicguard_a47faf04:
+
+    "경비병은 당신을 무시하고, 갈망하던 절정을 거부당한 몸은 감미로운 고통 속에서 몸부림친다." with hpunch
+
+translate korean odachi_event_01_ad398d09:
+
+    "맥주를 내준 뒤 오다치와 한동안 수다를 떤다. 그는 기분이 좋아 보인다."
+
+translate korean odachi_bond_02a_f8f26c63:
+
+    "이제 허리 아래로 홀딱 벗은 둘은 이미 발기한 채로 반대편에서 검객에게 다가간다."
+
+translate korean odachi_bond_02a_4af3b4bc:
+
+    "상대가 놀라 입을 떡 벌린 틈을 타 길고 질척한 키스로 끌어당긴다. 팔로는 그를 계속 들어 올린 채로..."
+
+translate korean odachi_bond_02a_54646802:
+
+    Trei "-아앗!"
 
 translate korean bathhouse_work3_2a8c45e7:
 
@@ -6916,9 +9340,17 @@ translate korean private_bath1_2a264d2b:
 
     Fen "앗!"
 
+translate korean private_bath1_8357fb70:
+
+    Fen "아!"
+
 translate korean bathhouse_private_massage_b54595d7:
 
     Fen naked hot2 "네!"
+
+translate korean bathhouse_private_massage_bf9d631e:
+
+    "안마사가 당신 가슴 위로 손을 미끄러뜨려 가슴 근육을 꽉 주무른다."
 
 translate korean unlock_personal_service_298d4ce2:
 
@@ -7052,13 +9484,37 @@ translate korean khaleb_personal_01_d4455216:
 
     "그래도 어찌어찌 꽤 괜찮은 시간을 보냈고, 그들도 나갈 때 꽤 만족한 얼굴이다."
 
+translate korean terrance_bond_03pre_4cb18afe:
+
+    "그러고 보니 그가 어디 사는지, 집에선 어떻게 지내는지 아무것도 모른다는 생각에 호기심이 생긴다."
+
 translate korean terrance_bond_03pre_5bf2782e:
 
     Fen "좋아요!"
 
+translate korean terrance_bond_03_c81ab914:
+
+    "그를 따라 집 안으로 들어가는데, 테런스가 당신을 보고 있는 게 느껴진다."
+
 translate korean terrance_bond_03_37163057:
 
     Fen "!" with vpunch
+
+translate korean terrance_bond_03_9ff906c2:
+
+    "뒤에 테런스가 있는 게 느껴지고, 깊은 한숨 소리가 들린다."
+
+translate korean terrance_bond_03_ad5b8ce9:
+
+    "항의하려고 돌아보는데, 테런스가 당신 바지의 불룩한 곳을 빤히 쳐다보고 있어서 얼굴이 달아오른다."
+
+translate korean terrance_bond_03_54025a50:
+
+    "테런스가 아주 진지한 걸 보고 고개를 끄덕인다."
+
+translate korean terrance_bond_03_sex_f2513d7f:
+
+    Fen "와..."
 
 translate korean khaleb_bond_01_966f0bdf:
 
@@ -7259,6 +9715,10 @@ translate korean raise_01_5e0de08f:
 translate korean raise_01_c7d336f9:
 
     "잠시 생각을 정리한 뒤, 기지개를 켜고 하루를 시작할 준비를 한다."
+
+translate korean fen_tailservice_menu_5c47ace5:
+
+    Fen "그럴 여윳돈이 없어서..."
 
 translate korean fen_tailservice_rabbit_1c991c27:
 
@@ -7792,9 +10252,17 @@ translate korean gunther_unlockcooking_17fd2438:
 
     Fen smile "알겠어요."
 
+translate korean about_Niall_check_in_ca6bef7b:
+
+    Niall wink "너한테 보여 주고 싶은 멋진 걸 진짜로 다 하려면, 진짜 영웅다운 몸이 필요하겠어."
+
 translate korean about_Niall_check_in_1f9b888b:
 
     Fen "응?"
+
+translate korean about_Niall_check_in_c9cb6531:
+
+    Fen "아!" nointeract
 
 translate korean about_Niall_hug_friends_39717a06:
 
@@ -7819,6 +10287,10 @@ translate korean niall_bond_02_e79b2801:
 translate korean niall_bond_02_b33adb6d:
 
     Fen "…"
+
+translate korean niall_bond_02_e11fab85:
+
+    Fen shock "뭐, 뭐라고요!?"
 
 translate korean niall_bond_02_a92082c6:
 
@@ -7851,6 +10323,22 @@ translate korean about_Niall_hug_966f0bdf:
 translate korean niall_convo_01_1f22be6d:
 
     Niall stresse "좋아하는 사람 많은 건 아는데, 조개 같은 건 생긴 것도 냄새도 너무 징그럽고 이상하단 말이지."
+
+translate korean fen_tailservice_stoicguard_24b207ca:
+
+    "대답은 금방 온다. 그가 재빨리 당신 어깨를 붙잡고 다리를 걷어차 넘어뜨린다." with hpunch
+
+translate korean fen_tailservice_stoicguard_3c4736af:
+
+    "잠시 뒤 그가 멈추고, 일어서서 허리띠를 푸는 소리가 들린다."
+
+translate korean fen_tailservice_stoicguard_c009f8ee:
+
+    "불편함에 바닥에서 살짝 몸을 꿈틀대는데, 경비병이 허리띠를 다시 채우는 소리가 들린다..."
+
+translate korean fen_tailservice_timidguard2_9db4280d:
+
+    "경비병이 놀라 비명을 지르는 사이, 그를 술통 위에 앉히고 한 발 물러선다. 그의 손이 당신 바지에서 빠져나가는 게 느껴진다."
 
 translate korean lunch_service_grimwald_1967d115:
 
