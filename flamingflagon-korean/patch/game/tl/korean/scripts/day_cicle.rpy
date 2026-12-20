@@ -4,6 +4,26 @@ translate korean day_start_061ee115:
 
     centered "-다음 날-"
 
+translate korean day_activity_menu_2b2d2856:
+
+    "곧 공개 예정"
+
+translate korean work_start_2a8c45e7:
+
+    Fen "네."
+
+translate korean work_end_free_c06aeb21:
+
+    Fen smile "고마워요."
+
+translate korean market_menu_2b2d2856:
+
+    "곧 공개 예정"
+
+translate korean market_menu_2b2d2856_1:
+
+    "곧 공개 예정"
+
 translate korean market_murry_b30048dc:
 
     Fen 2 stern "…"

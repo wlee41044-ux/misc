@@ -16,6 +16,14 @@ translate korean ragnar_intro_a20cefa7_1:
 
     "…"
 
+translate korean ragnar_intro_30ba6cd6:
+
+    Ragnar "네?"
+
+translate korean ragnar_intro_a823038f:
+
+    Ragnar "네?!"
+
 translate korean ragnar_intro_a533dc2d_1:
 
     Ragnar "…"

@@ -12,13 +12,27 @@ def file_rank(path):
     order = ["script.rpy", "screens.rpy", "scripts/events.rpy", "scripts/events2.rpy", "scripts/events3.rpy"]
     return order.index(p) if p in order else 10
 
+_SRC_CACHE = {}
+def true_line(u):
+    """영어 원본 대본에서 이 대사가 실제로 있는 줄 번호 (장면 순서대로 번역하려고)."""
+    src = u.get("src") or ("", 0)
+    p = os.path.join(SRC, (src[0] or "")[5:])
+    if p not in _SRC_CACHE:
+        _SRC_CACHE[p] = open(p, encoding="utf-8-sig").read().split("\n") if os.path.isfile(p) else []
+    lines = _SRC_CACHE[p]
+    o = u["orig"][0].strip() if u["kind"] == "say" else None
+    if o:
+        for i, l in enumerate(lines):
+            if l.strip() == o: return i + 1
+    return src[1] or 0
+
 def ordered_texts():
     """플레이 순서에 가깝게: 화면 글자 → script → events … 같은 문장은 한 번만."""
     items = []
     for u in U:
         src = u.get("src") or ("", 0)
         key = (0 if u["kind"] == "str" and "common" not in u["tlfile"] else 1 if u["kind"] == "str" else 2,
-               file_rank(src[0]), src[0] or "", src[1] or 0)
+               file_rank(src[0]), src[0] or "", true_line(u))
         lits = [u["old"]] if u["kind"] == "str" else [l for o in u["orig"] for l in LIT.findall(o)]
         items.append((key, lits))
     items.sort(key=lambda x: x[0])
@@ -29,15 +43,21 @@ def ordered_texts():
                 seen.add(l); out.append(l)
     return out
 
+import hashlib
+def H(text):  # 영어 원문 대신 해시로 번역을 저장 (저장소에 원문을 안 올리려고)
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+
 def load_ko():
-    ko = {}
+    by_hash = {}
     for f in sorted(glob.glob(os.path.join(W, "ko", "*.tsv"))):
-        b = os.path.basename(f)[:-4]
-        src = dict(l.rstrip("\n").split("\t", 1) for l in open(os.path.join(W, "batches", b + ".tsv"), encoding="utf-8") if "\t" in l)
         for l in open(f, encoding="utf-8"):
-            if "\t" not in l: continue
-            k, v = l.rstrip("\n").split("\t", 1)
-            if k in src: ko['"' + src[k] + '"'] = v
+            if "\t" in l:
+                k, v = l.rstrip("\n").split("\t", 1)
+                by_hash[k] = v
+    ko = {}
+    for t in ordered_texts():
+        h = H(t[1:-1])
+        if h in by_hash: ko[t] = by_hash[h]
     return ko
 
 TAG = re.compile(r'\{[^{}]*\}|\[[^\[\]]*\]')
@@ -50,13 +70,16 @@ def check(en, ko):
     return errs
 
 def export(n=300):
-    os.makedirs(os.path.join(W, "batches"), exist_ok=True)
-    texts = ordered_texts()
-    for i in range(0, len(texts), n):
-        with open(os.path.join(W, "batches", "%03d.tsv" % (i // n + 1)), "w", encoding="utf-8") as f:
-            for j, t in enumerate(texts[i:i + n]):
-                f.write("%d\t%s\n" % (i + j, t[1:-1]))
-    print("문장", len(texts), "묶음", (len(texts) + n - 1) // n)
+    """아직 번역 안 된 문장만 장면 순서대로 묶음 파일로 (키 = 해시)."""
+    import shutil as _sh
+    d = os.path.join(W, "batches"); _sh.rmtree(d, ignore_errors=True); os.makedirs(d)
+    ko = load_ko()
+    todo = [t for t in ordered_texts() if t not in ko]
+    for i in range(0, len(todo), n):
+        with open(os.path.join(d, "b%03d.tsv" % (i // n + 1)), "w", encoding="utf-8") as f:
+            for t in todo[i:i + n]:
+                f.write("%s\t%s\n" % (H(t[1:-1]), t[1:-1]))
+    print("남은 문장", len(todo), "묶음", (len(todo) + n - 1) // n)
 
 def build(out):
     ko = load_ko()

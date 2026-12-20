@@ -1,5 +1,9 @@
 # 한국어 번역 (팬 번역)
 
+translate korean complete_clothes_purchase_428352c6:
+
+    Gunther "사실 식기도 좀 사려고 한다. 주로 그릇이랑 접시, 그리고 숟가락 같은 것도."
+
 translate korean bondlvup0203_c7d81329:
 
     "{color=#16f58d}{i}새 레시피를 해금할 수 있습니다!{/i}{/color}"
@@ -19,6 +23,10 @@ translate korean bondlvup1202_c7d81329:
 translate korean bondlvup1203_a4aff089:
 
     "{color=#16f58d}{i}'빵집'이 해금되었습니다!{/i}{/color}"
+
+translate korean bondlvup12end_27b3038a:
+
+    "{color=#16f58d}{i}카마우와의 유대 - 종료{/i}{/color}"
 
 translate korean start_4b0a052d:
 
@@ -1152,21 +1160,1029 @@ translate korean start_50fd49ae:
 
     Gunther "이걸 네가 만들었다고?!"
 
+translate korean start_93d6828f:
+
+    Fen stresse "뭐가 문제예요?"
+
+translate korean start_92c28d05:
+
+    Gunther stresse2 "이거 정말 맛있다! 이거 큰일 날 수도 있겠는데."
+
+translate korean start_9b077abf:
+
+    Fen "큰일이요? 왜요?"
+
+translate korean start_e628fa53:
+
+    Gunther stresse4 "손님들이 맛있다고 하면 오늘 밤 버틸 만큼 양이 안 될 거 아니냐!"
+
+translate korean start_c2a33abf:
+
+    Fen stern "평소에 {b}사장님{/b} 수프는 다 팔려요?"
+
+translate korean start_11a8ed3d:
+
+    Gunther stern "그게… 아니. 그래도 누가 배곯는 건 생각만 해도 싫다."
+
+translate korean start_a21c2d1e:
+
+    Fen smile "제가 더 만들면 되죠."
+
+translate korean start_886bd785:
+
+    Gunther normal "그래야 할지도 모르겠다."
+
+translate korean start_3e52a4d1:
+
+    "호랑이는 남은 걸 싹 먹어 치우고, 빈 그릇까지 몇 번 핥은 뒤 바 뒤로 돌아간다."
+
+translate korean start_920039ef:
+
+    Gunther "좋아, 손님들 온 것 같다."
+
+translate korean start_a89c2d61:
+
+    "귀가 쫑긋 서자마자 문이 활짝 열리고 사람들이 우르르 술집으로 몰려든다."
+
+translate korean start_5ef2de73:
+
+    Patron1 "오, 뭐가 이렇게 좋은 냄새가 나?"
+
+translate korean start_bb70e706:
+
+    Patron2 "군터, 늘 먹던 걸로 한 병!"
+
+translate korean start_4e98e018:
+
+    Patron3 "저 귀여운 애는 누구야?"
+
+translate korean start_525f3924:
+
+    Patron4 "군터한테 어린 애인이 생긴 거야?!"
+
+translate korean start_689de6ef:
+
+    Gunther "{sc=1.5}{b}{size=50}다들 조용히 해!{/size}{/b}{sc}"
+
+translate korean start_ec999456:
+
+    "군터의 목소리가 인파 위로 쩌렁쩌렁 울리자 모두 금세 조용해졌다."
+
+translate korean start_229a4236:
+
+    Gunther smile2 "일손을 하나 들였다. 앞으로 자주 볼 테니 익숙해져라."
+
+translate korean start_42c3e6fd:
+
+    Gunther stern "그리고 이 녀석 괴롭히는 놈 있다는 소리 들리면 나한테 혼날 줄 알아, 알겠냐?!"
+
+translate korean start_ef432428:
+
+    Fen "음… 안녕하세요, 여러분."
+
+translate korean start_c92fb8ad:
+
+    Patron1 "진짜 귀엽다!"
+
+translate korean start_8a16981a:
+
+    Patron3 "새 볼거리가 생겼네."
+
+translate korean start_211f971f:
+
+    Patron2 "내 맥주는?!"
+
+translate korean start_26cf909a:
+
+    Gunther "바로 갑니다!"
+
+translate korean start_c6659f2a:
+
+    Gunther wink "좋아 [name], 넌 부엌에 있으면서 수프 한 솥 더 끓일 재료가 있는지 봐 둬."
+
+translate korean start_bb349b6a:
+
+    "주목받는 자리에서 벗어나게 된 게 고마워서, 재빨리 부엌으로 쏙 들어간다."
+
+translate korean start_146feeba:
+
+    "손님들이 계속 모여들고, 군터가 일하는 모습이 보인다."
+
+translate korean start_6358e8c7:
+
+    "덩치 큰 고양이는 양손에 술병을 세 개씩 거뜬히 들고, 꼬리로 꼭지를 조작한다."
+
+translate korean start_6b8b9eb7:
+
+    "그사이 사람들이 하나둘 모든 테이블과 바 자리를 채운다."
+
+translate korean start_def3b997:
+
+    "식탁에 재료를 모으면서도 계속 군터를 지켜본다."
+
+translate korean start_e41aa406:
+
+    "미소를 지으며 재료 손질을 이어 간다."
+
+translate korean start_e868eaca:
+
+    "가끔 군터가 스튜를 한 그릇 퍼 갈 때마다 솥이 쨍그랑 울린다."
+
+translate korean start_75b87b6b:
+
+    "한 그릇이 금세 세 그릇, 네 그릇이 되고… "
+
+translate korean start_2c55b527:
+
+    "다음 솥을 다 채울 즈음, 군터가 더러운 그릇을 한 아름 안고 부엌으로 들어온다."
+
+translate korean start_17308e2e:
+
+    Gunther "이럴 줄 알았지. [name], 그릇이랑 식기 좀 씻어 줘."
+
+translate korean start_07b26c88:
+
+    Gunther sweat "내일 더 사러 가야겠군. 다음 솥은 어떻게 돼 가냐?"
+
+translate korean start_f8a63299:
+
+    Fen "거의 다 돼서 곧 불에 올릴 수 있어요."
+
+translate korean start_6f9897e2:
+
+    Gunther smile "완벽해, 타고났구나!"
+
+translate korean start_24e9fa83:
+
+    "사장은 다시 홀로 돌아간다."
+
+translate korean start_35062061:
+
+    Fen stern "이 모든 게 어쩐지… 익숙하다."
+
+translate korean start_cdbbf5bb:
+
+    "다음 솥을 끓이는 동안 더러운 그릇을 씻기 시작한다."
+
+translate korean start_e46917a2:
+
+    "밤은 눈 깜짝할 새 지나가고, 군터가 마지막 주문을 외치자 가게는 거의 텅 빈다."
+
+translate korean start_afcedebd:
+
+    "가마솥을 닦는 동안 군터는 의자를 전부 테이블 위에 올리고 바닥을 쓴다."
+
+translate korean start_cb68656a:
+
+    Gunther "후, 다들 스튜를 정말 좋아하더라."
+
+translate korean start_ee1e36b7:
+
+    Fen "네, 솥에 긁어낼 것도 거의 안 남았어요."
+
+translate korean start_a6fa6006:
+
+    Gunther normal "내일 그릇이랑 접시 사러 가야 하니까, 그 김에 네 새 옷도 사자."
+
+translate korean start_307b9132:
+
+    Fen normal "군터, 너무 잘해 주시는 거 아니에요?"
+
+translate korean start_3c431429:
+
+    Gunther "복장 규정이 있는 건 아니지만, 작업복이라고 생각해라."
+
+translate korean start_60fb17ea:
+
+    Fen "고마워요."
+
+translate korean start_c6baa6ed:
+
+    Fen "-하암-"
+
+translate korean start_424c1261:
+
+    Gunther "잘 준비 됐냐?"
+
+translate korean start_2ff51382:
+
+    Fen smile "네, 그런 것 같아요."
+
+translate korean start_a0c86f23:
+
+    Gunther "그럼 가서 쉬어라. 그럴 자격 있다."
+
+translate korean start_c6cc9d2c:
+
+    Fen normal "사장님도 쉬세요."
+
+translate korean start_400ef36a:
+
+    Gunther grin "곧 잘 거다. 오늘 매상 세고 장부 좀 정리하고."
+
+translate korean start_b8945623:
+
+    Fen "네, 안녕히 주무세요."
+
+translate korean start_333ee62b:
+
+    Gunther normal "너도."
+
+translate korean start_2c1ee78e:
+
+    "방으로 올라가 침대에 털썩 쓰러진다."
+
+translate korean start_21d1b89e:
+
+    "눈꺼풀이 무거워지고 잠에 빠져들면서, 군터를 떠올린다."
+
+translate korean start_dd9f0679:
+
+    "오늘 밤 주문을 척척 받고 여러 테이블을 능숙하게 챙기던 그의 모습이 무언가를 떠올리게 한다… "
+
+translate korean start_212e43a4:
+
+    "어떤 가게가 기억난다."
+
+translate korean start_a936fa8c:
+
+    "네가 '주방'에서 일하는 동안 {b}그{/b}는 '홀'에서 일하던 곳."
+
+translate korean start_4aac1a2d:
+
+    "그는 나이 지긋한 개과였고, 둘은 작은 식당에서 함께 일했다."
+
+translate korean start_4dcc96c9:
+
+    "그는 그냥 늙은 개가 아니었다."
+
+translate korean start_20bd87ba:
+
+    centered "그는…"
+
+translate korean start_aada6a09:
+
+    centered "그는… "
+
+translate korean start_bb0768c0:
+
+    "그렇게, 창으로 쏟아지는 아침 햇살에 눈을 뜬다."
+
+translate korean start_238dad45:
+
+    "문 두드리는 소리가 나더니 군터가 빼꼼 들여다본다."
+
+translate korean start_deaa9633:
+
+    Gunther "오, 일어났구나. 옷도 입었고."
+
+translate korean start_6ce39a60:
+
+    Fen "아, 네. 눕자마자 그대로 곯아떨어졌어요."
+
+translate korean start_1a832c6e:
+
+    Gunther "그래 보이는군. 어젯밤 얼룩이 그대로 묻어 있잖아."
+
+translate korean start_00bcd309:
+
+    Fen stresse "아, 갈아입어야겠어요."
+
+translate korean start_b0d498d1:
+
+    Gunther normal "뭘로?"
+
+translate korean start_1d25e748:
+
+    Fen sweat "아, 맞다. 오늘 옷 사러 가기로 했죠."
+
+translate korean start_52c94d19:
+
+    Gunther smile2 "기억상실이 심하구나!"
+
+translate korean start_c0252615:
+
+    Gunther normal "아무튼, 평상복 사고 나면 깨끗한 작업복도 꼭 챙겨 주마."
+
+translate korean start_daf97d08:
+
+    Gunther "-킁킁-"
+
+translate korean start_741a5181:
+
+    Gunther normal "목욕시켜 줄까?"
+
 translate korean start_450371f0:
 
     Fen blush "네, 네?"
+
+translate korean start_1ab66294:
+
+    Gunther "목욕 말이다. 알잖아, 물이랑 비누로 몸 씻는 거."
+
+translate korean start_3a96b4cb:
+
+    Fen "목욕이 뭔지는 알아요. 누가 도와주겠다고 하는 게 익숙하지 않을 뿐이에요."
+
+translate korean start_098dc801:
+
+    Gunther "그래? 꽤 흔한 일인데. 나도 가끔 테런스 씻는 거 도와주거든."
+
+translate korean start_5880c311:
+
+    Gunther stresse4 "흠, 하긴 그 덩치면 정말 도움이 필요하긴 하겠네요."
+
+translate korean start_0c553a5c:
+
+    Fen "고, 고마워요. 그래도 혼자 할 수 있을 것 같아요."
+
+translate korean start_74757252:
+
+    Gunther normal "정말? 손이 많으면 일이 줄잖아."
+
+translate korean start_c43d6e40:
+
+    "사장의 제안에 볼이 더 화끈거려서, 점점 어색해지는 분위기를 슬쩍 피하려 애쓴다."
+
+translate korean start_5f8d1a12:
+
+    Fen sweat "그게요, 목욕하면 시간이 꽤 걸릴 거예요."
+
+translate korean start_79d23f74:
+
+    Fen "너무 늦게 나가면 붐빌 거고요."
+
+translate korean start_e6a6e90c:
+
+    Gunther "그렇다면야. 그럼 아래층에서 기다리마."
+
+translate korean start_040772b0:
+
+    Fen normal "네, 금방 내려갈게요."
+
+translate korean start_25c09c50:
+
+    "호랑이가 방을 나가고, 혼자 그 자리에 서 있다."
+
+translate korean start_026fff33:
+
+    Fen stern "휴."
+
+translate korean start_84f5696b:
+
+    Fen blush2 "그 손이 내 알몸에… "
+
+translate korean start_9bf0f3f6:
+
+    "고개를 세차게 젓는다."
+
+translate korean start_f0838ff0:
+
+    Fen blush "이러다간 {b}진짜로{/b} 찬물 목욕이 필요하겠어."
+
+translate korean start_f938c277:
+
+    "마음을 가다듬고, 발톱으로 털의 엉킨 부분을 재빨리 몇 군데 풀어낸다."
+
+translate korean start_0167187a:
+
+    Gunther "펠다 구경할 준비 됐냐?"
+
+translate korean start_2a8c45e7:
+
+    Fen "네."
+
+translate korean start_c32791d3:
+
+    Gunther "좋아, 꽤 큰 마을이라 기억할 게 많다."
+
+translate korean start_d08c5fe2:
+
+    "술집 앞 길에서 마을의 온갖 건물 지붕이 보인다."
+
+translate korean start_06bb4928:
+
+    "밝고 따뜻한 아침 햇살을 가리는 구름 한 점 없다. 정말 멋진 날이다."
+
+translate korean start_3511af12:
+
+    "다른 사람들도 하나둘 나와 가게 문을 열고 하루 장사를 시작한다."
+
+translate korean start_8df31a17:
+
+    "길 아래쪽에서 철컹거리는 소리가 들린다."
+
+translate korean start_23695865:
+
+    "돌아보니, 갑옷을 온몸에 두른 사람이 커다란 뾰족 모자를 쓴 사람과 나란히 걸어가고 있다."
+
+translate korean start_8e0e3ca7:
+
+    Fen "저 옷차림은 뭐예요?"
+
+translate korean start_9e7e04df:
+
+    Gunther "누구, 저 둘?"
 
 translate korean start_c1b44104:
 
     Fen "응."
 
+translate korean start_a8f8fe63:
+
+    Gunther stern "아마 던전에 가는 모험가들일 거다."
+
+translate korean start_a27e8502:
+
+    Fen "아… "
+
+translate korean start_06849056:
+
+    "무슨 말인지 하나도 모르겠다."
+
+translate korean start_5ad091c7:
+
+    "군터에게 펠다에 대해 더 물어보는 게 좋겠다."
+
+translate korean about_market_a6cfb501:
+
+    Gunther normal "시장 광장으로 갈 거다."
+
+translate korean about_market_82d77eef:
+
+    Fen normal "테런스도 거기서 일해요?"
+
+translate korean about_market_cd6cff8f:
+
+    Gunther "상인들이랑 계약해서 물건을 배달하지. 가끔 배달품 받으러 거기 와 있기도 하고."
+
+translate korean about_market_e03a8e28:
+
+    Gunther "장인들이 거기 노점이나 가게를 많이 열어. 거래를 트기 좋지."
+
+translate korean about_market_dff6e81a:
+
+    Gunther smile "그래도 농산물은 농부한테 직접 가는 게 좋더라."
+
+translate korean about_market_a776b796:
+
+    Fen smile "그렇겠네요. 거기 뭐가 있을지 빨리 보고 싶어요."
+
+translate korean about_church_465e0eba:
+
+    Gunther normal "저 건물이 교회다."
+
+translate korean about_church_46ddd685:
+
+    Fen "교회요?"
+
+translate korean about_church_02a2ae92:
+
+    Gunther stern "그래, 난 딱히 신앙심이 없어서. 가 본 적은 거의 없다."
+
+translate korean about_church_a83d8b8e:
+
+    Gunther "그들 교리는 잘 모르지만, 사제들은 친절한 것 같더군."
+
+translate korean about_church_7574ff3c:
+
+    Gunther normal "병원 노릇도 한다. 사실 따지고 보면 네가 맨 처음 간 곳이 저기야."
+
+translate korean about_church_d4764078:
+
+    Fen stern "네?"
+
+translate korean about_church_c3fddbe5:
+
+    Gunther "다 죽어 가는 꼴이었으니까. 거기서 상처를 씻기고 붕대를 감아 줬지."
+
+translate korean about_church_dfc937fd:
+
+    Gunther grin "몇 시간 만에 술집으로 데려가도 된다고 하더군."
+
+translate korean about_church_18cdc2a3:
+
+    Fen normal "그럼 감사 인사를 드려야겠네요."
+
+translate korean about_church_d1bdbfd6:
+
+    Fen stern "흠. 술집엔 잘 안 오시나 봐요."
+
+translate korean about_church_8f7d485d:
+
+    Gunther normal "안 오지. 대부분 치료하고 기도하면서 지내거든."
+
+translate korean about_church_37f7afca:
+
+    Gunther smile "그래도 사제 중에 좀 게으름 피우기로 유명한 녀석이 하나 있다. 그 녀석은 다른 사람들보다 자주 오지."
+
+translate korean about_church_3dcd1ec9:
+
+    Gunther normal "언젠가 술집에서 마주칠지도 모르겠다."
+
+translate korean about_dungeon_9780aa50:
+
+    Gunther "펠다의 제일가는 명소지."
+
+translate korean about_dungeon_e86b9621:
+
+    Gunther normal "사방에서 모험가들이 거기 들어가려고 여기로 몰려든다."
+
+translate korean about_dungeon_419c21c8:
+
+    Fen stern "그 안에 뭐가 있는데요?"
+
+translate korean about_dungeon_6091a0f2:
+
+    Gunther stern "온갖 위험이 있지만, 놀라운 보물도 있다."
+
+translate korean about_dungeon_6e801d7d:
+
+    Gunther "던전은 그 깊은 곳까지 들어갈 만큼 용감한 자에게 명성과 부, 그 이상을 안겨 주지."
+
+translate korean about_dungeon_3617824e:
+
+    Fen stresse "아, 근데 관건은 살아서 돌아오는 거겠네요."
+
+translate korean about_dungeon_c69b26b9:
+
+    Gunther normal "바로 그거다. 그리고 말해 두는데, 못 돌아오는 녀석이 정말 많아."
+
+translate korean about_bars_8c12dcfe:
+
+    Gunther normal "저기? 그냥 싸구려 술집이다."
+
+translate korean about_bars_050bfc96:
+
+    Fen stern "펠다에 술집이 또 있어요?"
+
+translate korean about_bars_abbbd788:
+
+    Gunther "그래!"
+
+translate korean about_bars_603a71b4:
+
+    Gunther "여행자랑 모험가가 많이 오다 보니, 펠다엔 먹고 마실 곳이 많거든."
+
+translate korean about_bars_822009cd:
+
+    Gunther smile2 "그래도 안심해라, 불꽃 술잔이 마을에서 제일 좋은 술을 제일 싼 값에 판다!"
+
+translate korean about_bars_7e92d3a1:
+
+    Fen smile "그럼 저 멋있게 생긴 건물에 있는 술집은 뭐예요?"
+
+translate korean about_bars_c2a0bf0f:
+
+    Gunther stresse3 "에… 꽤 잘난 척하는 곳이지."
+
+translate korean about_bars_7a6fc122:
+
+    Gunther stresse "스스로 '클럽 제로'라고 부르더군."
+
+translate korean about_bars_932b45b9:
+
+    Gunther grin "내가 보기엔 멍청한 곳이야. 아무나 다 들어가는데 무슨 클럽이야?"
+
+translate korean about_bars_87422b2d:
+
+    Fen smile2 "그러고 보면 불꽃 술잔도 딱히 불타오르진 않잖아요."
+
+translate korean about_bars_cd90ce4d:
+
+    Gunther shock "에…!"
+
+translate korean about_bars_6596384c:
+
+    "군터가 반박하려고 입을 열지만, 말은 알아들을 수 없는 투덜거림으로 흐지부지된다."
+
+translate korean shopping_34ab1697:
+
+    Fen normal "좋아, 장 보러 가자."
+
+translate korean shopping_66c5246b:
+
+    Gunther normal "중앙 광장 너머에 있다."
+
+translate korean shopping_e97bc3d3:
+
+    "상인들이 하루를 시작하려고 노점을 여느라 시장이 북적인다."
+
+translate korean shopping_904bf180:
+
+    "군터가 실패와 바늘 그림 간판이 걸린 노점으로 데려간다."
+
+translate korean shopping_9bfa2be4:
+
+    "계산대 뒤에서 뾰족한 귀 한 쌍이 쏙 올라온다."
+
+translate korean shopping_b15eadbf:
+
+    "키 작은 중년 남자가 종종걸음으로 나와 덩치 큰 고양이를 올려다본다."
+
+translate korean shopping_d3a25b98:
+
+    "그는 근처 상자 위로 올라가 군터와 눈높이를 맞춘다."
+
+translate korean shopping_8dff0de6:
+
+    "작은 남자의 냄새를 맡아 본다."
+
+translate korean shopping_30f4fef9:
+
+    "미루나무 향에 은은한 사향 냄새가 섞여 있다."
+
+translate korean shopping_c9ff315a:
+
+    Gunther "좋은 아침, 머리."
+
+translate korean shopping_eb2d2a1f:
+
+    Gunther "이쪽은 상인 머리다. 수수료를 조금 받고 시장에서 네 물건을 홍보하고 팔아 주지."
+
+translate korean shopping_a37c8afa:
+
+    Murry "이 멋진 신사분을 팔러 오셨나?"
+
+translate korean shopping_2b1e0f05:
+
+    Fen "네?!"
+
+translate korean shopping_df555790:
+
+    Gunther "아니야, 머리. 그런 거 아니다."
+
+translate korean shopping_dbe9eaf7:
+
+    Fen stresse "여기서 사람도 팔아요?"
+
+translate korean shopping_a8d07655:
+
+    Gunther normal "아니, 안 판다. 노예 계약은 수백 년 전에 금지됐어."
+
+translate korean shopping_abe6ccec:
+
+    Murry smile "그냥 놀리는 것뿐이야."
+
+translate korean shopping_b3befc44:
+
+    Gunther sweat3 "그래, '그냥'이겠지."
+
+translate korean shopping_9e1bbd90:
+
+    Murry normal "에헴, 이른 아침부터 늠름한 젊은이가 하나도 아니고 둘이나 찾아 주시다니, 무슨 일로?"
+
+translate korean shopping_b4a864a8:
+
+    Gunther normal "여기 [name]한테 새 옷 좀 사 주려고."
+
+translate korean shopping_70d9b52c:
+
+    Murry hot "오호호! 당신 눈에만 보여 줄 감질나는 옷? 군터가 그런 취향인 줄은 몰랐네."
+
+translate korean shopping_eb5632d9:
+
+    Gunther blush4 "아니야, 머리. [name]은 불꽃 술잔에 새로 들어온 직원이다."
+
+translate korean shopping_16ceb0c0:
+
+    Murry stresse "뭐, 뭐라고? 일손을 들였다고? 그래서 이렇게 끔찍한 누더기를 입고 있는 거야?"
+
+translate korean shopping_60de9ea3:
+
+    Gunther stern "우리 작업복을 그렇게 표현하는 건 별로네요… "
+
+translate korean shopping_2f8af632:
+
+    Murry blush "가엾어라, 깨끗하고 편한 걸로 찾아 줄게."
+
+translate korean shopping_6f273b77:
+
+    Gunther sweat3 "적당한 걸로 골라 줘."
+
+translate korean shopping_f604111a:
+
+    Gunther stern "그리고 손은 가만히 둬, 머리!"
+
+translate korean shopping_883e227c:
+
+    "작은 상인은 상자에서 뛰어내려 노점 안쪽으로 쏙 들어간다."
+
+translate korean shopping_349fa531:
+
+    "잠시 뒤 그는 옷을 한 아름 안고 돌아온다."
+
+translate korean shopping_62318008:
+
+    Murry "자, 막 들어온 것들이야. 펠다에서 지금 제일 유행하는 거라고!"
+
 translate korean shopping_c2c17120:
 
     Gunther "… "
 
+translate korean shopping_22ad487a:
+
+    Gunther "그냥 평범한 옷인데요."
+
+translate korean shopping_555a57f3:
+
+    "이것저것 옷을 골라 본다. 선택지가 꽤 많다."
+
+translate korean shopping_09f3e5db:
+
+    "셔츠 두 벌로 좁혀 고민하다가, 한쪽 천이 더 부드러워서 그걸로 마음을 정한다."
+
+translate korean shopping_678ec439:
+
+    "마침내 편하고 몸에 맞을 것 같은 한 벌로 결정한다."
+
+translate korean shopping_13580f15:
+
+    Fen "이거 마음에 드는데, 맞을지 모르겠네요."
+
+translate korean shopping_6d658b34:
+
+    Gunther "입어 봐도 되냐?"
+
+translate korean shopping_604d2d0f:
+
+    Murry hot "물론이지. 여기서 벗으면 할인도 해 줄게."
+
+translate korean shopping_ffb1c78b:
+
+    Gunther stern "…얼마나 할인해 주는데?"
+
+translate korean shopping_ced856c5:
+
+    Murry normal "스물?"
+
+translate korean shopping_e3c9d94a:
+
+    Gunther normal "스물다섯."
+
+translate korean shopping_7d88a7fd:
+
+    Murry smile "거래 성사."
+
+translate korean shopping_2631a684:
+
+    Fen stresse "잠깐만요… "
+
+translate korean shopping_f18d74c5:
+
+    Fen "저한테는 안 물어봐요?"
+
+translate korean shopping_55977c57:
+
+    Gunther "물론 물어봐야지! 얼마든지 흥정해도 돼."
+
+translate korean shopping_003e5c84:
+
+    Fen sweat "벗는 거 말이에요… "
+
+translate korean shopping_fecf617c:
+
+    Gunther "아… 뭐, 그렇겠네."
+
+translate korean shopping_d37cba59:
+
+    "돌아가는 걸 보니, 여기선 알몸이 부끄러운 일이 아닌 것 같다. 하지만… "
+
+translate korean accept_strip_710b6031:
+
+    Fen blush "좋아요, 할게요… "
+
+translate korean accept_strip_8942c9ad:
+
+    Fen "서른이면요!"
+
+translate korean accept_strip_25e0cfad:
+
+    Gunther "!"
+
+translate korean accept_strip_e24c78be:
+
+    Murry "어머어머, 이 젊은이 흥정 한번 세게 하네…"
+
+translate korean accept_strip_76c1126e:
+
+    Murry smile "거래 성사!"
+
+translate korean accept_strip_9bd7e9be:
+
+    Gunther smile "좋아! 잘했다, [name]!"
+
+translate korean accept_strip_8de86310:
+
+    "머리의 노점 안으로 들어가니 시장 광장에서는 보이지 않는다."
+
+translate korean accept_strip_fb1f2a62:
+
+    "주위를 둘러보자, 머리와 군터가 눈이 마주치는 순간 시선을 홱 돌린다."
+
+translate korean accept_strip_5af189e7:
+
+    "재빨리 더러운 옷을 벗어 던지고 새 옷을 걸친다."
+
+translate korean accept_strip_2072b170:
+
+    Fen "오, 딱 맞네요."
+
+translate korean accept_strip_6e057fcf:
+
+    Gunther "잘 어울린다. 이걸로 하지."
+
+translate korean decline_strip_957fe20d:
+
+    Fen "저는 그냥 저쪽에서 입어 볼게요… "
+
+translate korean decline_strip_e1baba7d:
+
+    Gunther "원한다면야."
+
+translate korean decline_strip_3c82e7ef:
+
+    Murry normal "그럼 정가로."
+
 translate korean decline_strip_46d27bda:
 
     Gunther "-한숨-"
+
+translate korean decline_strip_5fd2bc76:
+
+    Fen stern "어… 금방 올게요."
+
+translate korean decline_strip_1fc9e81d:
+
+    "좀 더 은밀하게 갈아입을 곳을 찾아 두리번거린다."
+
+translate korean decline_strip_a5eeba7a:
+
+    "대부분 탁 트인 곳이지만, 머리의 노점 반대편 술통 더미 두 개 사이에서 좁은 틈을 찾아낸다."
+
+translate korean decline_strip_6845df94:
+
+    "막힌 구석이라 옷을 벗기에 충분히 가려진다."
+
+translate korean decline_strip_137600a7:
+
+    "몇 초 뒤, 새 옷을 입고 모퉁이를 돌아 나온다."
+
+translate korean decline_strip_b9a20988:
+
+    Fen "어때요?"
+
+translate korean decline_strip_e53fcd95:
+
+    Murry hot "황홀할 지경이야!"
+
+translate korean decline_strip_00ecd690:
+
+    Murry "잘 어울린다."
+
+translate korean decline_strip_89583333:
+
+    Fen 2 smile "엄청 편해요, 마음에 들어요."
+
+translate korean decline_strip_a4b362a2:
+
+    Gunther "그럼 됐다."
+
+translate korean complete_clothes_purchase_4e25321f:
+
+    "군터가 머리에게 새 옷값을 치른다."
+
+translate korean complete_clothes_purchase_9e7aadfd:
+
+    Murry smile "늘 거래해 줘서 고마워. 또 필요한 거 있으면 찾아와."
+
+translate korean complete_clothes_purchase_098d5527:
+
+    Fen 2 normal "고마워, 머리."
+
+translate korean complete_clothes_purchase_7a1d28da:
+
+    Gunther "사실 식기도 좀 사려고 한다. 주로 그릇이랑 접시, 그리고 숟가락 같은 것도."
+
+translate korean complete_clothes_purchase_d89aeea4:
+
+    Murry "물론이지, 목공 길드에서 마침 할인 중이라 내가 다 구해 줄 수 있어. 주문서만 간단히 쓰면 돼."
+
+translate korean complete_clothes_purchase_c678e893:
+
+    "상인이 메모를 휘갈겨 써서 군터에게 건넨다."
+
+translate korean complete_clothes_purchase_2ad94962:
+
+    Gunther "자, 여기."
+
+translate korean complete_clothes_purchase_bd4b5699:
+
+    "군터가 머리에게 작은 동전 주머니를 건넨다."
+
+translate korean complete_clothes_purchase_5d1820a8:
+
+    Murry "이거면 다 될 거야. 오늘 안에 테런스한테 배달시킬 수 있을 거고."
+
+translate korean complete_clothes_purchase_8a741bd0:
+
+    Gunther grin "역시 머리가 최고야. 다음에 보자."
+
+translate korean complete_clothes_purchase_45cd175c:
+
+    "작은 상인은 둘에게 윙크를 날리고는 군터의 배달 준비를 하러 서둘러 간다."
+
+translate korean complete_clothes_purchase_3ea41b67:
+
+    "장보기를 마칠 즈음 시장이 활기를 띠기 시작한다."
+
+translate korean complete_clothes_purchase_69acb6b9:
+
+    Gunther "테런스 오기 전에 술집에서 처리할 일이 좀 있다."
+
+translate korean complete_clothes_purchase_fe3a1be8:
+
+    Fen "제가 도울 일 있어요?"
+
+translate korean complete_clothes_purchase_f13546dd:
+
+    Gunther "내가 다 알아서 할 수 있을 것 같다. 그보다 문 열기 전에 마를 수 있게 작업복을 먼저 빨아 두는 게 좋겠다."
+
+translate korean complete_clothes_purchase_7c0db078:
+
+    Fen 2 smile "네!"
+
+translate korean complete_clothes_purchase_a2898158:
+
+    "불꽃 술잔으로 돌아온다."
+
+translate korean complete_clothes_purchase_cf144377:
+
+    "군터는 안으로 들어가고, 너는 더러운 옷을 빨 물을 긷는다."
+
+translate korean complete_clothes_purchase_a644c923:
+
+    "옷의 얼룩을 문지르다 보니 묘한 기시감이 든다."
+
+translate korean complete_clothes_purchase_92a38fee:
+
+    "손이 이 일을 수없이 해 본 것만 같다… "
+
+translate korean complete_clothes_purchase_8940228d:
+
+    Gunther "야, 같은 데만 계속 문지르다간 구멍 나겠다."
+
+translate korean complete_clothes_purchase_b5b879c4:
+
+    "문득, 몇 분째 같은 자리만 문지르고 있었다는 걸 깨닫는다."
+
+translate korean complete_clothes_purchase_ac7c5923:
+
+    Fen 2 stern "아… 음, 정말 안 빠지는 얼룩이라서요."
+
+translate korean complete_clothes_purchase_a775320f:
+
+    Gunther "그래도 빠진 것 같네."
+
+translate korean complete_clothes_purchase_488773b8:
+
+    "-또각-또각-또각-"
+
+translate korean complete_clothes_purchase_8c004155:
+
+    Gunther "젠장, 일찍 왔네. 빨리 말려."
+
+translate korean complete_clothes_purchase_2eda14b3:
+
+    Fen "그건 시간이 꽤 걸릴 텐데요… "
+
+translate korean complete_clothes_purchase_dd05342c:
+
+    Gunther "물러서 봐."
+
+translate korean complete_clothes_purchase_2496e636:
+
+    "뒤로 물러서자 군터가 젖은 옷 위로 몸을 숙인다."
+
+translate korean complete_clothes_purchase_b738a5ba:
+
+    "고양이가 숨을 깊이 들이쉬고는 흠뻑 젖은 천 위로 살살 숨을 내뿜는다."
+
+translate korean complete_clothes_purchase_3a778c5c:
+
+    "폐에서 뜨거운 바람이 뿜어져 나와 작업복을 순식간에 말린다."
+
+translate korean complete_clothes_purchase_8e510bd6:
+
+    Gunther smile "이제 옷 입어. 슬슬 문 열 준비 해야 한다."
+
+translate korean complete_clothes_purchase_3735a0af:
+
+    Fen "알겠어요!"
+
+translate korean decline_strip_6cc8e15d:
+
+    "대부분 탁 트인 곳이지만, 머리의 노점 반대편 술통 더미 두 개 사이에서 좁은 틈을 찾아낸다."
 
 translate korean strings:
 

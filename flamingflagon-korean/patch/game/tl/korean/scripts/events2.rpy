@@ -1,5 +1,9 @@
 # 한국어 번역 (팬 번역)
 
+translate korean boulder_bond01_0fe198fb:
+
+    Fen stern "!"
+
 translate korean boulder_bond02_82aab444:
 
     Boulder "…"
@@ -35,6 +39,14 @@ translate korean boulder_bond02_finish_a590e1ce:
 translate korean boulder_bond02_finish_b33adb6d:
 
     Fen "…"
+
+translate korean kamau_bond_04_2b6fff2e:
+
+    Kamau "아…"
+
+translate korean kamau_bond_04_732829c7:
+
+    Kamau "흐음…"
 
 translate korean kamau_bond_04_3b0af46a:
 
@@ -119,6 +131,10 @@ translate korean kamau_bond_04_otherface_57562eff:
 translate korean kamau_bond_04_otherface_06db76c4:
 
     Kamau "…"
+
+translate korean kamau_bond_04_goodend2_aa4eca25:
+
+    Kamau "네?"
 
 translate korean kamau_bond_04_goodend2_164a3f39:
 

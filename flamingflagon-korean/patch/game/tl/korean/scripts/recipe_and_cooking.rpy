@@ -32,6 +32,10 @@ translate korean taste_chocolatecookie_2e62a296:
 
     Fen blush "기분이 어때?"
 
+translate korean taste_chocolatecookie_b2f543bd:
+
+    Gunther stern "네?"
+
 translate korean taste_yolkbun_0d6b517b:
 
     Fen "알겠어요."
@@ -39,6 +43,10 @@ translate korean taste_yolkbun_0d6b517b:
 translate korean taste_shepherdspie_e79b2801:
 
     Gunther "…"
+
+translate korean taste_bakedpotato_53fd160e:
+
+    Fen "아…"
 
 translate korean cooking_shepherdspie_a20cefa7:
 
