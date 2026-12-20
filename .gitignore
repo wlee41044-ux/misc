@@ -1,0 +1,6 @@
+# 게임 원문이 들어 있는 작업 파일은 올리지 않음
+flamingflagon-korean/work/units.json
+flamingflagon-korean/work/batches/
+flamingflagon-korean/work/src
+__pycache__/
+flamingflagon-korean/work/fonts/
