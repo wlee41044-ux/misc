@@ -34,17 +34,36 @@ fi
 N=$(newest); NV=${N%% *}; NF=${N#* }
 [ -n "$N" ] || { echo "게임 ZIP이 없어요. $PAGE 에서 받은 뒤 다시 실행해 주세요."; exit 1; }
 if [ -d "${NF%.zip}/game" ]; then GAMEDIR="${NF%.zip}"; else
-  OLD=$(ls -d "$DL"/FlamingFlagon-*-pc 2>/dev/null | while read f; do echo "$(ver "$f") $f"; done | sort -V | tail -1 | cut -d' ' -f2-)
   echo "게임 $NV 압축 푸는 중… (몇 분 걸려요)"
   unzip -q -o "$NF" -d "$DL"
   GAMEDIR="$DL/$(basename "$NF" .zip)"
-  if [ -n "$OLD" ] && [ -d "$OLD/game/saves" ]; then
-    mkdir -p "$GAMEDIR/game/saves"
-    for f in "$OLD/game/saves"/*; do [ -e "$GAMEDIR/game/saves/$(basename "$f")" ] || cp -r "$f" "$GAMEDIR/game/saves/"; done
-    echo "  예전 버전 세이브를 옮겼어요. 예전 폴더($(basename "$OLD"))와 ZIP은 지워도 돼요."
-  fi
 fi
 [ -d "$GAMEDIR/game" ] || { echo "$GAMEDIR/game 폴더를 못 찾았어요."; exit 1; }
+
+# 세이브 옮기기: 폰 저장소 어디에 있든 이 게임 세이브(*.save, persistent)를 찾아 새 게임 폴더로 복사
+SHARED="$HOME/storage/shared"
+TARGET="$GAMEDIR/game/saves"
+echo "세이브 찾는 중…"
+CANDS=$( { ls -d "$DL"/FlamingFlagon-*-pc/game/saves 2>/dev/null
+           find "$SHARED" -maxdepth 7 -type d \( -name 'FlamingFlagon-1672267706' -o -path '*lamingFlagon*/saves' -o -path '*lamingflagon*/saves' \) 2>/dev/null
+           ls -d "$SHARED"/Android/data/*lamingFlagon*/files/saves "$SHARED"/Android/data/*lamingflagon*/files/saves 2>/dev/null
+         } | sort -u )
+N=0; OIFS=$IFS; IFS=$(printf "\n_"); IFS=${IFS%_}
+for d in $CANDS; do
+  [ "$(cd "$d" 2>/dev/null && pwd -P)" = "$(mkdir -p "$TARGET" && cd "$TARGET" && pwd -P)" ] && continue
+  [ -n "$(ls "$d" 2>/dev/null | grep -E "\.save$|^persistent$")" ] || continue
+  echo "  찾음: ${d#$SHARED/}"
+  for f in "$d"/*.save "$d"/persistent; do
+    [ -f "$f" ] || continue
+    t="$TARGET/$(basename "$f")"
+    if [ ! -e "$t" ] || [ "$f" -nt "$t" ]; then cp -p "$f" "$t"; N=$((N+1)); fi
+  done
+done
+IFS=$OIFS
+if [ "$N" -gt 0 ]; then echo "  세이브 $N개를 옮겼어요."
+elif [ -z "$(ls "$TARGET" 2>/dev/null)" ]; then
+  echo "  세이브를 못 찾았어요. 예전 게임을 안드로이드 앱(APK)으로 했다면 그 세이브는 앱 안에 잠겨 있어서 꺼낼 수 없어요."
+fi
 
 echo "최신 한글 패치 받는 중…"
 TMP=$(mktemp -d)
