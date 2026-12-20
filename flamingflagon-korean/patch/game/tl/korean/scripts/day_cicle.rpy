@@ -28,6 +28,10 @@ translate korean market_murry_b30048dc:
 
     Fen 2 stern "…"
 
+translate korean backyard_gunther_menu_60164b05:
+
+    Gunther "응?"
+
 translate korean free_day_061ee115:
 
     centered "-다음 날-"

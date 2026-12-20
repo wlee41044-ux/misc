@@ -1,8 +1,16 @@
 # 한국어 번역 (팬 번역)
 
+translate korean taste_spaghetti3_a63bac4d:
+
+    Gunther stresse "[name]..."
+
 translate korean taste_starcookie_ff826e7d:
 
     Gunther stern2 "…"
+
+translate korean taste_starcookie_71e5ffb4:
+
+    Gunther stern2 "응..."
 
 translate korean taste_chocolatecookie_539666f5:
 
@@ -43,6 +51,10 @@ translate korean taste_yolkbun_0d6b517b:
 translate korean taste_shepherdspie_e79b2801:
 
     Gunther "…"
+
+translate korean taste_shepherdspie_c815dab3:
+
+    Fen stern "흐음..."
 
 translate korean taste_bakedpotato_53fd160e:
 

@@ -1,5 +1,9 @@
 # 한국어 번역 (팬 번역)
 
+translate korean ragnar_intro_b831f6ea:
+
+    "{color=#eb4710}???{/color}" "[name]..."
+
 translate korean ragnar_intro_a20cefa7:
 
     "…"

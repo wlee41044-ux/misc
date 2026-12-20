@@ -36,6 +36,10 @@ translate korean boulder_bond02_810c3654:
 
     Boulder normal "이렇게."
 
+translate korean boulder_bond02_fbeda0f3:
+
+    Fen "흐음..."
+
 translate korean boulder_bond02_chest_9399b039:
 
     Boulder "음..."
@@ -79,6 +83,10 @@ translate korean kamau_bond_04_83d6c544:
 translate korean kamau_bond_04_end1_c27265ab:
 
     "!!!" with vpunch
+
+translate korean kamau_bond_04_end2_47ea4975:
+
+    Kamau "[name]..."
 
 translate korean kamau_bond_04_end2_b33adb6d:
 
@@ -140,6 +148,10 @@ translate korean kamau_bond_04_badend_b33adb6d_2:
 
     Fen "…"
 
+translate korean kamau_bond_04_badend_9a85de3a:
+
+    Gunther "음."
+
 translate korean kamau_bond_04_badend_b33adb6d_3:
 
     Fen "…"
@@ -175,6 +187,10 @@ translate korean kamau_bond_04_goodend2_aa4eca25:
 translate korean kamau_bond_04_goodend2_164a3f39:
 
     Fen "응?"
+
+translate korean kamau_bond_04_goodend2_afba9ec7:
+
+    Kamau "정말요?"
 
 translate korean kamau_bond_04_gohome_3a4f94b9:
 
