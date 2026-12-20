@@ -1022,6 +1022,15 @@ translate korean strings:
     old "An error occured when trying to download game data:"
     new "게임 데이터를 내려받는 중 오류가 발생했습니다:"
 
+    old "This game cannot be run until the game data has been downloaded."
+    new "게임 데이터를 다 내려받기 전에는 게임을 실행할 수 없어요."
+
+    old "Retry"
+    new "다시 시도"
+
+    old "Click to play the video."
+    new "눌러서 영상 재생"
+
     old "Self-voicing support is limited when using a touch screen."
     new "터치스크린에서는 음성 읽기 지원이 제한됩니다."
 
