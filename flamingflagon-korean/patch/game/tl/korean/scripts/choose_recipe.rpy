@@ -19,3 +19,45 @@ translate korean strings:
 
     old "None"
     new "없음"
+
+    old "Pea Soup"
+    new "완두콩 수프"
+
+    old "Apple Pie"
+    new "애플파이"
+
+    old "Cream Soup"
+    new "크림 수프"
+
+    old "Pizza"
+    new "피자"
+
+    old "Fish Steak"
+    new "생선 스테이크"
+
+    old "Spicy Grilled Fish"
+    new "매운 생선구이"
+
+    old "Spaghetti"
+    new "스파게티"
+
+    old "Spaghetti+"
+    new "스파게티+"
+
+    old "Roast Mountain"
+    new "로스트 마운틴"
+
+    old "Braised Fish"
+    new "생선 조림"
+
+    old "Chestnut Soup"
+    new "밤 수프"
+
+    old "Bun"
+    new "번"
+
+    old "Cookies"
+    new "쿠키"
+
+    old "Shepherds Pie"
+    new "셰퍼드 파이"

@@ -22,3 +22,12 @@ translate korean strings:
 
     old "Tail Service"
     new "꼬리 서비스"
+
+    old "Bakery"
+    new "빵집"
+
+    old "Lake"
+    new "호수"
+
+    old "Boulders camp"
+    new "볼더의 야영지"

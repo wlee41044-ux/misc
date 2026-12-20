@@ -599,6 +599,27 @@ translate korean strings:
     old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp11]/35{/size}"
     new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp11]/35{/size}"
 
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp11]/40{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp11]/40{/size}"
+
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp13]/10{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp13]/10{/size}"
+
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp13]/20{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp13]/20{/size}"
+
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp13]/25{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp13]/25{/size}"
+
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp13]/30{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp13]/30{/size}"
+
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp13]/35{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp13]/35{/size}"
+
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp13]/40{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp13]/40{/size}"
+
     old "{size=30}Tail Service 6{/size}"
     new "{size=30}꼬리 서비스 6{/size}"
 
@@ -629,6 +650,51 @@ translate korean strings:
     old "{color=#9343fc}{size=60}{font=GlowSans-Bold.otf}Xan{/font}{/size}{/color}\n{size=40}{font=GlowSans-Bold.otf}Bond Level{/font}{/size}   -"
     new "{color=#9343fc}{size=60}{font=GlowSans-Bold.otf}잔{/font}{/size}{/color}\n{size=40}{font=GlowSans-Bold.otf}유대 레벨{/font}{/size}   -"
 
+    old "{color=#d40252}{size=110}{font=GlowSans-Bold.otf}Volaz{/font}{/size}{/color}"
+    new "{color=#d40252}{size=110}{font=GlowSans-Bold.otf}볼라즈{/font}{/size}{/color}"
+
+    old "{size=40}{font=GlowSans-Bold.otf}Baron{/font}{/size}"
+    new "{size=40}{font=GlowSans-Bold.otf}남작{/font}{/size}"
+
+    old "{color=#02a3d4}{size=110}{font=GlowSans-Bold.otf}Flash{/font}{/size}{/color}"
+    new "{color=#02a3d4}{size=110}{font=GlowSans-Bold.otf}플래시{/font}{/size}{/color}"
+
+    old "{size=40}{font=GlowSans-Bold.otf}Lusty Bunny{/font}{/size}"
+    new "{size=40}{font=GlowSans-Bold.otf}음탕한 토끼{/font}{/size}"
+
+    old "{color=#d43602}{size=110}{font=GlowSans-Bold.otf}Glint{/font}{/size}{/color}"
+    new "{color=#d43602}{size=110}{font=GlowSans-Bold.otf}글린트{/font}{/size}{/color}"
+
+    old "{color=#00e5ed}{size=110}{font=GlowSans-Bold.otf}Oran{/font}{/size}{/color}"
+    new "{color=#00e5ed}{size=110}{font=GlowSans-Bold.otf}오란{/font}{/size}{/color}"
+
+    old "{size=40}{font=GlowSans-Bold.otf}Passionate Bear{/font}{/size}"
+    new "{size=40}{font=GlowSans-Bold.otf}열정적인 곰{/font}{/size}"
+
+    old "{color=#00aaed}{size=110}{font=GlowSans-Bold.otf}Noafimm{/font}{/size}{/color}"
+    new "{color=#00aaed}{size=110}{font=GlowSans-Bold.otf}노아핌{/font}{/size}{/color}"
+
+    old "{size=40}{font=GlowSans-Bold.otf}Young Acolyte{/font}{/size}"
+    new "{size=40}{font=GlowSans-Bold.otf}젊은 수련 사제{/font}{/size}"
+
+    old "{color=#e45b00}{size=110}{font=GlowSans-Bold.otf}Bali{/font}{/size}{/color}"
+    new "{color=#e45b00}{size=110}{font=GlowSans-Bold.otf}발리{/font}{/size}{/color}"
+
+    old "{size=40}{font=GlowSans-Bold.otf}Bright Servant{/font}{/size}"
+    new "{size=40}{font=GlowSans-Bold.otf}밝은 시종{/font}{/size}"
+
+    old "{color=#02b4d4}{size=110}{font=GlowSans-Bold.otf}Xan{/font}{/size}{/color}"
+    new "{color=#02b4d4}{size=110}{font=GlowSans-Bold.otf}잔{/font}{/size}{/color}"
+
+    old "{size=40}{font=GlowSans-Bold.otf}Silent Servant{/font}{/size}"
+    new "{size=40}{font=GlowSans-Bold.otf}과묵한 시종{/font}{/size}"
+
+    old "{color=#06756e}{size=110}{font=GlowSans-Bold.otf}Arek{/font}{/size}{/color}"
+    new "{color=#06756e}{size=110}{font=GlowSans-Bold.otf}아렉{/font}{/size}{/color}"
+
+    old "{color=#a52f00}{size=110}{font=GlowSans-Bold.otf}Trei{/font}{/size}{/color}"
+    new "{color=#a52f00}{size=110}{font=GlowSans-Bold.otf}트레이{/font}{/size}{/color}"
+
     old "{size=30}Chocolate Repeat{/size}"
     new "{size=30}초콜릿 한 번 더{/size}"
 
@@ -640,3 +706,21 @@ translate korean strings:
 
     old "{size=30}Workday visits 2{/size}"
     new "{size=30}근무일 방문 2{/size}"
+
+    old "{size=30}Lunch Service?{/size}"
+    new "{size=30}점심 영업?{/size}"
+
+    old "{size=30}Lunch Service 1{/size}"
+    new "{size=30}점심 영업 1{/size}"
+
+    old "{size=30}Lunch Service 2{/size}"
+    new "{size=30}점심 영업 2{/size}"
+
+    old "{size=30}Lunch Service 3{/size}"
+    new "{size=30}점심 영업 3{/size}"
+
+    old "{size=55}{font=GlowSans-Bold.otf}Bond Points{/font}  [bondexp13]/none{/size}"
+    new "{size=55}{font=GlowSans-Bold.otf}유대 포인트{/font}  [bondexp13]/없음{/size}"
+
+    old "{size=30}Bond Story 4{/size}"
+    new "{size=30}유대 이야기 4{/size}"

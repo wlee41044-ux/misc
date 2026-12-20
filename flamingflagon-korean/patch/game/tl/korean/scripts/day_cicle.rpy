@@ -132,3 +132,45 @@ translate korean strings:
 
     old "Attentive Service"
     new "정성 어린 접대"
+
+    old "Back to market"
+    new "시장으로 돌아가기"
+
+    old "Quick serve (1 AP)"
+    new "빠른 서빙 (행동력 1)"
+
+    old "Chat (1AP)"
+    new "잡담 (행동력 1)"
+
+    old "Attentive Service (AP 3)"
+    new "정성 어린 접대 (행동력 3)"
+
+    old "You are now serving Uriah."
+    new "지금 유라이어를 접대하고 있습니다."
+
+    old "Quick serve (1AP)"
+    new "빠른 서빙 (행동력 1)"
+
+    old "Attentive Service (3AP)"
+    new "정성 어린 접대 (행동력 3)"
+
+    old "You are now serving Kamau."
+    new "지금 카마우를 접대하고 있습니다."
+
+    old "You are now serving Boulder."
+    new "지금 볼더를 접대하고 있습니다."
+
+    old "You are now serving Grimwald."
+    new "지금 그림월드를 접대하고 있습니다."
+
+    old "Skip the day"
+    new "하루 건너뛰기"
+
+    old "Do you want to continue skipping?"
+    new "계속 건너뛸까?"
+
+    old "Terrance is here..."
+    new "테런스가 왔다…"
+
+    old "Offer chocolate to Gunther"
+    new "군터에게 초콜릿을 준다"

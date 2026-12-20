@@ -1,0 +1,300 @@
+4b9a3ec97ae6	{#month}1월
+3f56ed5e5caa	{#month}2월
+4a0266cd6c45	{#month}3월
+0691221c5b7b	{#month}4월
+145d60e88122	{#month}5월
+396708b1f512	{#month}6월
+9b21568022de	{#month}7월
+aa1801a1ebe6	{#month}8월
+05b78bf1672c	{#month}9월
+d04973a6b3b2	{#month}10월
+3b50c3d7fb1a	{#month}11월
+04d0735192e4	{#month}12월
+2e00580ed1bf	{#month_short}1월
+8ed6cf2ce57e	{#month_short}2월
+925d9503070e	{#month_short}3월
+184df10e8f61	{#month_short}4월
+185c37a897a6	{#month_short}5월
+8622a3ee841f	{#month_short}6월
+50f2c610f731	{#month_short}7월
+741314a763de	{#month_short}8월
+2761baa8d780	{#month_short}9월
+cdc58ddc660c	{#month_short}10월
+0d47bd4979fd	{#month_short}11월
+c2fec1b33a07	{#month_short}12월
+8551f5523123	%m월 %d일 %H:%M
+743176b0e5c2	%s번 슬롯에 저장: [text]
+c953d0e6d730	%s번 슬롯 불러오기: [text]
+c412a7969717	[text] 슬롯 삭제
+04a7014f0232	자동 저장 페이지
+ae85e630b006	빠른 저장 페이지
+f61988104688	[text] 페이지
+2d6e5c5ccb80	다음 페이지.
+688ec91cfbe0	이전 페이지.
+0a7b7229f585	빠른 저장 완료.
+d616fadbdc6b	빠른 저장.
+069e5af8f30d	빠른 불러오기.
+81a479148471	언어 [text]
+a26e65aaa2f7	The interactive director is not enabled here.
+5172c02ca587	⬆
+d947974a094f	⬇
+e9b450d14bc2	완료
+acdaf9a2d1d6	(statement)
+43426b710a62	(tag)
+53caf22f1ff5	(attributes)
+bd92ea807699	(transform)
+b69dc33e0906	(transition)
+34c6a0fa5079	(channel)
+6250e7b3e0e9	(filename)
+64fbd995d3b6	변경
+61cc55aa0453	추가
+77dfd2135f4d	취소
+e963907dac5c	제거
+09639339df14	Statement:
+817a37a1c4c6	Tag:
+b8087185e5ee	Attributes:
+9dbdad55e985	Transforms:
+34f4fac7d43e	Behind:
+c53ba37387d8	Transition:
+626418139ea6	Channel:
+e80ac943e027	Audio Filename:
+410bf23a3f08	정말이에요?
+7314169228fd	이 저장 파일을 삭제할까요?
+00c016880e73	저장 파일을 덮어쓸까요?
+a9d74225178d	불러오면 저장하지 않은 진행 상황은 사라집니다.\n정말 불러올까요?
+ac99b4cb8b29	정말 종료할까요?
+bb404712adf2	메인 메뉴로 돌아갈까요?\n저장하지 않은 진행 상황은 사라집니다.
+4a0dea703ffa	회상을 끝낼까요?
+6fdefba71c28	건너뛰기를 시작할까요?
+62db0e16b03e	다음 선택지까지 건너뛸까요?
+4ee9fb4d30fd	안 읽은 대사를 다음 선택지까지 건너뛸까요?
+e1c71a3cf71f	스크린샷을 %s(으)로 저장하지 못했습니다.
+96f08ba89baf	스크린샷을 %s(으)로 저장했습니다.
+0df8010d4234	건너뛰기 모드
+cc5d6003a864	This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}.
+59b189070af7	display
+ea4adba8db85	transitions
+562ce494466b	skip transitions
+4a227facb26b	video sprites
+1bd13b148a33	show empty window
+6428d6df3ad0	text speed
+8a231ed2018f	joystick
+80787125ab43	joystick...
+c7e16815bdd6	skip
+82a0dc121e38	skip unseen [text]
+ed0075d80f0f	skip unseen text
+35a9c60c2508	begin skipping
+2df1146a9404	after choices
+cb576bf14282	skip after choices
+94de44795c53	auto-forward time
+22edc124fcf6	auto-forward
+275cdc1c6c3d	Auto forward
+751fdf32b139	auto-forward after click
+de506190645f	automatic move
+2d93ed43ba48	wait for voice
+02c009cb5d92	voice sustain
+00059fc58536	self voicing
+152c2dac112f	self voicing volume drop
+bbb1453f91e3	clipboard voicing
+d32d4b3550ab	debug voicing
+3dd4a692bccd	emphasize audio
+2aedafc9faa5	rollback side
+1b9edf64a2e8	gl powersave
+4f873af4d22f	gl framerate
+e1ffb03f42b7	gl tearing
+dddef186ef71	font transform
+05f055f84598	font size
+7ff7bf8e324d	font line spacing
+c62c21ae7d41	system cursor
+06ba785ee430	renderer menu
+90f82d2b8fed	accessibility menu
+196bad7df9b1	music volume
+b898faac845f	sound volume
+0c87c6f5de81	voice volume
+bc716cdfa629	mute music
+02d27764a021	mute sound
+bab936897ab9	mute voice
+fb835bb9248f	mute all
+8eba4b80729c	클립보드 읽기가 켜졌습니다. 끄려면 'shift+C'를 누르세요.
+c4c233ae4435	음성 읽기라면 \"[renpy.display.tts.last]\"라고 읽었을 겁니다. 끄려면 'alt+shift+V'를 누르세요.
+639b836ba977	음성 읽기가 켜졌습니다. 끄려면 'v'를 누르세요.
+525b345728f8	빈 슬롯.
+50f94286ba30	이전
+bc981983e7f5	다음
+2292d7744031	조이스틱 설정
+f081b56b4bbf	Developer Menu
+121622cb3bf4	Interactive Director (D)
+da536f18057e	Reload Game (Shift+R)
+c344ff515824	Console (Shift+O)
+37e856c318cd	Variable Viewer
+fa64b4413330	Image Location Picker
+645b81d25312	Filename List
+b40bf0155855	Show Image Load Log (F4)
+a1f3268c7092	Hide Image Load Log (F4)
+d11c79239468	Image Attributes
+0e9ebacd8c7a	[name] [attributes] (hidden)
+bd76fbd26059	[name] [attributes]
+1d9074b24459	Nothing to inspect.
+1f611afb0bd4	Hide deleted
+155310b1a9ac	Show deleted
+1682007a0f20	Return to the developer menu
+bc1658688e87	Rectangle: %r
+806a6519492e	Mouse position: %r
+580be87e1df1	Right-click or escape to quit.
+df686f6d5c31	Rectangle copied to clipboard.
+8544d55d1e7a	Position copied to clipboard.
+5d90ad862895	Type to filter: 
+2429e9c1b47a	Textures: [tex_count] ([tex_size_mb:.1f] MB)
+e64c923d2cc5	Image cache: [cache_pct:.1f]% ([cache_size_mb:.1f] MB)
+20cf7da48bf7	✔ 
+3c1c32069248	✘ 
+6549c264de99	\n{color=#cfc}✔ predicted image (good){/color}\n{color=#fcc}✘ unpredicted image (bad){/color}\n{color=#fff}Drag to move.{/color}
+5b389cb19bf2	Displayable Inspector
+b7152342a267	Size
+99a0efc6cfd8	Style
+d219c68101f5	Location
+52122fbbd1be	Inspecting Styles of [displayable_name!q]
+17da5ca01e5d	displayable:
+d4e5a3b32dda	        (no properties affect the displayable)
+c5b2ba59770d	        (default properties omitted)
+d2eb24aeeb3c	<repr() failed>
+86f7e437faa5	a
+22ea1c649c82	q
+85d18ea8ab07	앱 스토어에 연결 중\n잠시만 기다려 주세요...
+629848ca4c5a	The Ren'Py Updater is not supported on mobile devices.
+aa7338786048	An error is being simulated.
+dafe7662b5db	Either this project does not support updating, or the update status file was deleted.
+0543acc0124a	This account does not have permission to perform an update.
+d06c4d22e4cd	This account does not have permission to write the update log.
+0480129308f2	Could not verify update signature.
+f07cadf9d643	The update file was not downloaded.
+0ade5bc0be72	The update file does not have the correct digest - it may have been corrupted.
+25eb571aff14	While unpacking {}, unknown type {}.
+2b460630969a	Updater
+3ad4297c3388	An error has occured:
+597d303670af	Checking for updates.
+50945d540fdb	This program is up to date.
+92b2f782adc3	[u.version] is available. Do you want to install it?
+46c38946e772	Preparing to download the updates.
+ea6f0d6b5d3e	Downloading the updates.
+52e88d243e49	Unpacking the updates.
+c141fbde8d38	Finishing up.
+e9bb1d99fccf	The updates have been installed. The program will restart.
+14f6a82c0f26	The updates have been installed.
+76dc9f6ac1c9	The updates were cancelled.
+02ed4a4a3934	진행
+bff50911f729	[count]장 중 [index]번째 그림은 잠겨 있습니다.
+859d455b8ebd	이전
+edee9402d198	다음
+fe81e873a891	슬라이드쇼
+63143b6f8007	돌아가기
+e72008facbad	렌더러
+68b019bc4449	자동 선택
+2e21dac17bdf	Force GL Renderer
+a80db444057c	Force ANGLE Renderer
+44eb845ec4b2	Force GLES Renderer
+a2645c16315c	Force GL2 Renderer
+e488980bb9e7	Force ANGLE2 Renderer
+3a549d192e18	Force GLES2 Renderer
+6631a2fadb46	켜기 (차단 목록 없음)
+20063ad90532	켜기
+8f4b82cf09fe	절전
+55023d4d792b	프레임 속도
+5cc847f94fce	화면
+e6c3dd630428	60
+22d200f8670d	30
+c2c54021d53f	티어링
+bed701eb2b1a	다음에 실행할 때 적용됩니다.
+aac6e3c197b6	성능 경고
+3014b30ce139	이 컴퓨터는 소프트웨어 렌더링을 쓰고 있습니다.
+9b8709c03132	이 게임에 필요한 GL2를 초기화할 수 없습니다.
+98b56ffa8a70	이 컴퓨터는 그래픽 표시에 문제가 있습니다: [problem].
+10f28d619406	그래픽 드라이버가 오래됐거나 제대로 작동하지 않을 수 있습니다. 화면이 느리거나 잘못 표시될 수 있습니다.
+8a30630ea8a9	{a=edit:1:log.txt}log.txt{/a} 파일에 원인을 찾는 데 도움이 되는 정보가 있을 수 있습니다.
+bae30d762272	해결 방법은 {a=[url]}설명서{/a}에서 볼 수 있습니다.
+68b78ee570f1	계속, 이 경고 다시 보기
+080cb8cc5e87	계속, 이 경고 다시 안 보기
+2d92f84dab94	렌더링 설정 바꾸기
+ecabbb37a3a9	보정할 게임패드 선택
+84c76a7ead2d	게임패드가 없습니다
+e127e7d626d3	[name] 보정 중 ([i]/[total])
+46cad656238a	'[control!s]' [kind]을(를) 누르거나 움직이세요.
+a1c3d20a58cc	건너뛰기 (A)
+d756c7fce03c	뒤로 (B)
+cf9b77061f7b	열기
+b270c01e584a	Opens the traceback.txt file in a text editor.
+b05ec76c64cb	Copy BBCode
+0399f4b60844	Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/.
+937b780ded6f	Copy Markdown
+70e6a822a0b2	Copies the traceback.txt file to the clipboard as Markdown for Discord.
+52e94dd9ca04	예외가 발생했습니다.
+f28daee2c0f5	되감기
+7ab428ea1e31	이전 시점으로 되돌려, 저장하거나 다른 선택지를 고를 수 있게 합니다.
+98f55db57c8e	무시
+4b3a924fd3a6	예외를 무시하고 계속합니다.
+6a6754a5c219	예외를 무시하고 계속합니다. 다른 오류가 이어질 수 있습니다.
+cce7155371fc	다시 불러오기
+7cf3274c2f04	게임을 디스크에서 다시 불러옵니다. 가능하면 게임 상태를 저장하고 복원합니다.
+9f3341d3710b	콘솔
+7ee8cee628b0	문제를 디버깅할 수 있는 콘솔을 엽니다.
+b87e88e4a210	게임을 종료합니다.
+b8f528b32eaf	스크립트 분석에 실패했습니다.
+cb10f1cb79d1	Opens the errors.txt file in a text editor.
+859abb38cb49	Copies the errors.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/.
+61fc0955794e	Copies the errors.txt file to the clipboard as Markdown for Discord.
+36985a940f58	고대비 텍스트
+bf742cbc4b7b	Open [text] directory.
+08ca07f409b9	Click to toggle attribute, right click to toggle negative attribute.
+c5ce9099b7ed	Click to set transform, right click to add to transform list.
+96a4291f4467	Click to set, right click to add to behind list.
+7f0ea52fef3f	이 저장 파일은 다른 기기에서 만들어졌습니다. 악의적으로 만든 저장 파일은 컴퓨터에 해를 끼칠 수 있습니다. 이 저장 파일을 만든 사람과 파일을 바꿀 수 있었던 모든 사람을 믿나요?
+58a26b385edf	저장 파일을 만든 기기를 믿나요? 그 기기를 혼자 쓰는 경우에만 예를 고르세요.
+a828adcf3850	high contrast text
+0941cd789bd5	audio when minimized
+2545712bce28	audio when unfocused
+ed005ad3f4ad	web cache preload
+43c55962cb3e	voice after game menu
+71f59842ec2d	main volume
+2dba60cc448e	mute main
+4018871ea49d	Speech Bubble Editor
+19532c909dd2	(hide)
+9c051fb8b3fb	동기화를 내려받았습니다.
+cfe2147dc7ce	Ren'Py 동기화 서버에 연결할 수 없습니다.
+d0771422a1ad	Ren'Py 동기화 서버 응답 시간이 초과됐습니다.
+fe0df67ec055	Ren'Py 동기화 서버에 연결하는 중 알 수 없는 오류가 발생했습니다.
+fa87e5ec0830	Ren'Py 동기화 서버에 이 동기화 사본이 없습니다. 동기화 ID가 잘못됐거나 만료됐을 수 있습니다.
+9d9df0e1fee5	만들어 둔 동기화 ID를 입력하세요.\n직접 만들지 않은 동기화 ID는 절대 입력하지 마세요.
+c6eaee08c42f	동기화 ID 형식이 올바르지 않습니다.
+6ab28ebc7255	동기화를 복호화할 수 없습니다.
+9afcf7fad731	다른 게임의 동기화입니다.
+9bf12cb8d888	동기화에 이름이 잘못된 파일이 있습니다.
+b9907239ad69	저장 파일을 {a=https://sync.renpy.org}Ren'Py 동기화 서버{/a}에 올립니다.\n계속할까요?
+965f9e7bff25	동기화 ID 입력
+a7e2a57ebdd2	{a=https://sync.renpy.org}Ren'Py 동기화 서버{/a}에 연결합니다.
+ecc339aad1af	동기화 성공
+9ec6252a1a0c	동기화 ID:
+57ca92d5b34e	이 ID로 다른 기기에서 저장 파일을 내려받을 수 있습니다.\n이 동기화는 1시간 뒤 만료됩니다.\nRen'Py 동기화는 {a=https://www.renpy.org/sponsors.html}Ren'Py 후원자{/a}의 지원으로 운영됩니다.
+2e02623966f9	계속
+c30ef644165e	동기화 오류
+c3f6d39be151	접근성 메뉴. 위아래 방향키로 이동하고, Enter로 버튼과 막대를 실행하세요.
+e8cf24e424b6	Customize director.transforms to add more transforms.
+d43ed14b89e4	Click to set.
+96c8b876db56	Customize director.transitions to add more transitions.
+96ceadd70348	Customize director.audio_channels to add more channels.
+130f1a2f6bb5	이어서 하던 곳부터 계속할까요?
+77f811119d69	self voicing enable
+44c5489a6301	self voicing disable
+22022d062c54	clipboard voicing enable
+b144f3891c7d	clipboard voicing disable
+e54624af4026	debug voicing enable
+783d77bfda40	debug voicing disable
+dce0c7951f80	restore window position
+91ef0c1608b2	reset
+12cbdc4f47a3	(clear retained bubbles)
+f821ef65f3f2	No update methods found.
+407878cdc089	Could not download file list: 
+970dd3ad74a7	File list digest does not match.
+4b6b00639ca7	게임 데이터 내려받을 준비 중.
+5e751bdf81e2	게임 데이터 내려받는 중.
+36b66fa5d377	게임 데이터를 내려받았습니다.
+d951f0293a20	게임 데이터를 내려받는 중 오류가 발생했습니다:
